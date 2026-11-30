@@ -12,7 +12,7 @@ def card(n):
 <div class="sr">Oferta Torneio de Natal</div>
 <div class="tt">Voucher <span>1h30</span></div>
 <div class="nm">{nm}</div><div class="tm">{(tm+" · ") if tm!="TBD" else ""}{ct}</div>
-<div class="cond">Válido para 1 jogador num jogo de 1h30, ao fim de semana ou em horário off peak (2ª a 6ª, 09:00 às 18:00). Válido até 01/12/2027. Pessoal e intransmissível.</div></div>'''
+<div class="sig"><span>Data</span><i style="flex:0 0 16mm"></i><span>Rubrica do funcionário</span><i style="flex:1"></i></div><div class="cond">Válido para 1 jogador num jogo de 1h30, ao fim de semana ou em horário off peak (2ª a 6ª, 09:00 às 18:00). Válido até 01/12/2027. Pessoal e intransmissível.</div></div>'''
 CSS=f'''@page{{size:A4;margin:0}}*{{margin:0;box-sizing:border-box}}body{{font-family:Archivo;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .pg{{width:210mm;height:297mm;position:relative;page-break-after:always;overflow:hidden}}
 .grid{{position:absolute;left:{(210-2*W)/2}mm;top:{(297-5*H)/2}mm;display:grid;grid-template-columns:repeat(2,{W}mm);grid-auto-rows:{H}mm}}
@@ -20,12 +20,12 @@ CSS=f'''@page{{size:A4;margin:0}}*{{margin:0;box-sizing:border-box}}body{{font-f
 .band{{position:absolute;left:0;top:0;bottom:0;width:2.2mm;background:#e0213f}}
 .lg{{position:absolute;left:6mm;top:5mm;height:7mm}}
 .no{{position:absolute;right:5mm;top:5.6mm;font-weight:800;font-size:7pt;letter-spacing:.12em;color:#bfd84a}}
-.sr{{position:absolute;left:6mm;top:14mm;font-family:'Instrument Serif';font-style:italic;font-size:11pt;color:#5fd0f5}}
-.tt{{position:absolute;left:6mm;top:19mm;font-weight:900;font-stretch:112%;font-size:19pt;line-height:1;letter-spacing:-.02em;text-transform:uppercase}}
+.sr{{position:absolute;left:6mm;top:13.4mm;font-family:'Instrument Serif';font-style:italic;font-size:11pt;color:#5fd0f5}}
+.tt{{position:absolute;left:6mm;top:18.2mm;font-weight:900;font-stretch:112%;font-size:19pt;line-height:1;letter-spacing:-.02em;text-transform:uppercase}}
 .tt span{{color:#ff4d63}}
-.nm{{position:absolute;left:6mm;right:5mm;top:29.2mm;font-weight:800;font-size:8.5pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}.tm{{position:absolute;left:6mm;right:5mm;top:33.6mm;font-size:6pt;color:#c9d7e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.cond{{position:absolute;left:6mm;right:5mm;bottom:4.5mm;font-size:5.2pt;line-height:1.4;color:#c9d7e6;border-top:.25mm solid rgba(255,255,255,.2);padding-top:2mm}}
-.m{{position:absolute;background:#000}}'''
+.nm{{position:absolute;left:6mm;right:5mm;top:27.6mm;font-weight:800;font-size:8.5pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}.tm{{position:absolute;left:6mm;right:5mm;top:31.8mm;font-size:6pt;color:#c9d7e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.cond{{position:absolute;left:6mm;right:5mm;bottom:3.6mm;font-size:5pt;line-height:1.4;color:#c9d7e6;padding-top:0}}
+.m{{position:absolute;background:#000}}.sig{{position:absolute;left:6mm;right:5mm;top:36.6mm;height:8mm;background:#fff;border-radius:1.2mm;padding:0 2.4mm 1.6mm;display:flex;align-items:flex-end;gap:1.6mm;font-size:5.4pt;font-weight:700;color:#15406e;letter-spacing:.04em}}.sig i{{display:block;height:0;border-bottom:.2mm solid #15406e;margin-bottom:.3mm}}.sig span+i+span{{margin-left:2mm}}'''
 def marks():
     x0=(210-2*W)/2;y0=(297-5*H)/2;out=''
     for i in range(3):
