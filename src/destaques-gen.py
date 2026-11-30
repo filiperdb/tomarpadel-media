@@ -9,7 +9,7 @@ I={
 'bar':'<path d="M17 11h1a3 3 0 0 1 0 6h-1M9 12v6M13 12v6M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z"/><path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/>',
 'parceiros':'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>'}
 H=[('01-reservas','Reservas','reservas'),('02-precario','Preçário','precario'),('03-o-clube','O Clube','clube'),('04-natal-2026','Natal 2026','trofeu'),('05-mini-torneios','Mini-torneios','bola'),('06-aulas','Aulas','aulas'),('07-bar','Bar','bar'),('08-parceiros','Parceiros','parceiros'),('09-templarios','Templários','trofeu'),('10-open','Open','trofeu'),('11-aniversario','Aniversário','trofeu'),('12-interclub','Interclub','trofeu')]
-BG='background:radial-gradient(circle at 50% 50%,#1f5a96 0%,#15406e 45%,#0f3157 100%)'
+BG='background:#15406e'
 def svg(k,size): return f'<svg viewBox="0 0 24 24" width="{size}" height="{size}" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:#fff">{I[k]}</svg>'
 pages={}
 for f,lab,k in H:

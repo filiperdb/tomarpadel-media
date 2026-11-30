@@ -1,5 +1,5 @@
 A='file:///home/claude/bk/'
-RED='radial-gradient(circle at 50% 45%,#e0213f 0%,#c8102e 55%,#9e0b23 100%)'
+RED='#c8102e'
 hat='''<svg viewBox="0 0 300 260" width="230" style="position:absolute;left:LEFTpx;top:TOPpx;transform:rotate(ROTdeg);transform-origin:50% 85%">
 <path d="M44 196 C 72 120, 120 44, 205 32 C 250 26, 284 60, 266 98 C 244 90, 214 98, 206 128 C 198 156, 214 182, 238 196 Z" fill="#ffffff"/>
 <rect x="24" y="198" width="240" height="46" rx="23" fill="#ffffff" stroke="#c8102e" stroke-width="7"/>
