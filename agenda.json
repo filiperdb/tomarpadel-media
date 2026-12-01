@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T14:50:00+00:00",
+ "atualizado": "2026-12-01T14:46:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -98,7 +98,7 @@
    "hora": "18:30",
    "tipo": "post",
    "titulo": "Meme de Natal",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png",
    "legenda": "No Natal, o teu parceiro dá-te uma prenda. Em vez de culpas 🎁😅\n\nPelo menos durante o torneio. Marca o teu parceiro 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
   },
