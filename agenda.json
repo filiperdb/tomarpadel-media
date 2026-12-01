@@ -83,11 +83,11 @@
   },
   {
    "data": "2026-12-03",
-   "hora": "19:00",
-   "tipo": "story",
-   "titulo": "Torneio de Natal",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/torneios/natal-story.png"
+   "hora": "18:30",
+   "tipo": "post",
+   "titulo": "Meme de Natal",
+   "estado": "por_agendar",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png"
   },
   {
    "data": "2026-12-04",
