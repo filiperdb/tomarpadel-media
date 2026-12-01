@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T14:45:00+00:00",
+ "atualizado": "2026-12-01T14:50:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -15,7 +15,8 @@
    "tipo": "post",
    "titulo": "Resultados ao vivo",
    "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-post.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-post.png",
+   "legenda": "Queremos tornar a vossa experiência no Torneio de Natal ainda melhor.\n\nA partir de agora podem acompanhar tudo ao vivo no telemóvel: resultados, próximos jogos em cada campo, calendário e classificação dos grupos. Em \"Segue a tua equipa\" vês logo o teu próximo jogo e a tua posição.\n\ntomarpadel.pt/torneio/natal-2026 (ou aponta a câmara ao QR code da imagem)\n\nNo clube, junto à mesa da prova, vai estar também a televisão com os jogos a decorrer.\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-01",
@@ -31,7 +32,15 @@
    "tipo": "post",
    "titulo": "3 erros na rede",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
+   "legenda": "3 erros na rede que todos cometemos 🎾👉\n\nDesliza, guarda e envia ao teu parceiro de rede.\n\n#TomarPadel #Padel #DicasDePadel #Tomar #PadelPortugal",
+   "imagens": [
+    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
+    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-2.png",
+    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-3.png",
+    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-4.png",
+    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-5.png"
+   ]
   },
   {
    "data": "2026-12-02",
@@ -47,7 +56,8 @@
    "tipo": "post",
    "titulo": "Fotógrafa do torneio",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png",
+   "legenda": "Apresentamos a Filipa Teixeira, a fotógrafa do Torneio de Natal.\n\nDurante os três dias de torneio vai andar pelo clube a captar os melhores momentos, dentro e fora do campo. Por isso já sabem: sorriam, que ninguém escapa!\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-02",
@@ -63,7 +73,8 @@
    "tipo": "post",
    "titulo": "Bingo do padel",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/bingo-padel.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/bingo-padel.png",
+   "legenda": "Bingo do padel 🎾😂\n\nQuantas fizeste no último jogo? Conta nos comentários e marca o teu parceiro, ele sabe quais foram 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
   },
   {
    "data": "2026-12-03",
@@ -71,7 +82,8 @@
    "tipo": "post",
    "titulo": "Torneio do Barril",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post.png",
+   "legenda": "Torneio do Barril, powered by Carlsberg.\n\nDurante o Torneio de Natal há uma segunda competição: a equipa que beber mais imperiais ganha. As equipas são as mesmas do torneio.\n\nSempre que pedirem ao balcão, digam o nome da vossa equipa para as imperiais ficarem registadas. A classificação vai sendo atualizada no separador Barril, em tomarpadel.pt/torneio/natal-2026 (a imagem mostra um exemplo).\n\nBebam com responsabilidade.\n\n#tomarpadel #padel #torneiodenatal #carlsberg #tomar"
   },
   {
    "data": "2026-12-03",
@@ -87,7 +99,8 @@
    "tipo": "post",
    "titulo": "Meme de Natal",
    "estado": "por_agendar",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png",
+   "legenda": "No Natal, o teu parceiro dá-te uma prenda. Em vez de culpas 🎁😅\n\nPelo menos durante o torneio. Marca o teu parceiro 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
   },
   {
    "data": "2026-12-04",
@@ -95,7 +108,8 @@
    "tipo": "post",
    "titulo": "Começa hoje",
    "estado": "por_agendar",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png",
+   "legenda": "É hoje! O Torneio de Natal arranca às 19:00 com os primeiros jogos:\n\nNo Mercy vs Infiltrados · Campo Jovem\nNo Name Team vs Chingordos · Campo PS Auto Color Expert\nBate que entra vs BetterAnos · Campo Cidade Templária\n\nE o Torneio do Barril também arranca hoje. A primeira ronda é de quem?\n\nBom torneio a todos os atletas e visitantes! Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-04",
@@ -191,7 +205,8 @@
    "tipo": "post",
    "titulo": "Novo site",
    "estado": "por_agendar",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-post.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-post.png",
+   "legenda": "Temos site novo: tomarpadel.pt\n\nTudo sobre o clube num só sítio: preços e horário, aulas para todos os níveis, torneios com resultados ao vivo e como chegar. O botão Reservar leva-te direto à TiePlayer para marcares o teu campo.\n\nVisita, guarda nos favoritos e diz-nos o que achas.\n\n#tomarpadel #padel #tomar #padeltomar"
   },
   {
    "data": "2026-12-07",
