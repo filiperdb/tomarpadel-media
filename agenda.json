@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T15:00:00+00:00",
+ "atualizado": "2026-12-01T15:10:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -56,7 +56,7 @@
    "tipo": "post",
    "titulo": "Fotógrafa do torneio",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post-v3.png",
    "legenda": "Apresentamos a Filipa Teixeira, a fotógrafa do Torneio de Natal.\n\nDurante os três dias de torneio vai andar pelo clube a captar os melhores momentos, dentro e fora do campo. Por isso já sabem: sorriam, que ninguém escapa!\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
@@ -65,7 +65,7 @@
    "tipo": "story",
    "titulo": "Fotógrafa do torneio",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-story.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-story-v3.png"
   },
   {
    "data": "2026-12-02",
@@ -82,7 +82,7 @@
    "tipo": "post",
    "titulo": "Torneio do Barril",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post.png",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post-v3.png",
    "legenda": "Torneio do Barril, powered by Carlsberg.\n\nDurante o Torneio de Natal há uma segunda competição: a equipa que beber mais imperiais ganha. As equipas são as mesmas do torneio.\n\nSempre que pedirem ao balcão, digam o nome da vossa equipa para as imperiais ficarem registadas. A classificação vai sendo atualizada no separador Barril, em tomarpadel.pt/torneio/natal-2026 (a imagem mostra um exemplo).\n\nBebam com responsabilidade.\n\n#tomarpadel #padel #torneiodenatal #carlsberg #tomar"
   },
   {
@@ -91,7 +91,7 @@
    "tipo": "story",
    "titulo": "Torneio do Barril",
    "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story.png"
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story-v3.png"
   },
   {
    "data": "2026-12-03",
@@ -134,7 +134,7 @@
    "titulo": "Classificação, fim do 1.º dia",
    "estado": "automatico",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ex-claro.png",
-   "legenda": "Assim ficou a classificação no fim do 1.º dia do Torneio de Natal.\n\n[Líderes de cada categoria, preenchido com os resultados reais]\n\nNo Torneio do Barril, quem vai na frente é [equipa], com [n] imperiais.\n\nHoje há mais jogos. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+   "legenda": "Assim ficou a classificação no fim do 1.º dia do Torneio de Natal 🎾\n\n[Líderes de cada categoria, preenchido com os resultados reais]\n\nNo Torneio do Barril, quem vai na frente é [equipa], com [n] imperiais.\n\nHoje há mais jogos. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-05",
@@ -167,7 +167,7 @@
    "titulo": "Classificação, fim do 2.º dia",
    "estado": "automatico",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ex-azul-post.png",
-   "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia.\n\n[Quem está a caminho da final em cada categoria, preenchido com os resultados reais]\n\nNo Barril, [equipa] lidera com [n] imperiais. Ainda há tempo para dar a volta.\n\nAs finais são hoje à tarde. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+   "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia.\n\n[Quem está a caminho da final em cada categoria, preenchido com os resultados reais]\n\nNo Barril, [equipa] lidera com [n] imperiais. Ainda há tempo para dar a volta 🍺\n\nAs finais são hoje à tarde. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-06",
@@ -184,7 +184,7 @@
    "titulo": "Vencedores",
    "estado": "automatico",
    "imagem": null,
-   "legenda": "Temos campeões! Parabéns aos vencedores do Torneio de Natal:\n\n[Campeão e finalista de cada categoria, com o resultado da final]\n\nE o Torneio do Barril vai para [equipa], com [n] imperiais.\n\nObrigado a todos os atletas e visitantes que encheram o clube durante estes três dias, à Filipa Teixeira pelas fotos e ao nosso patrocinador oficial, P&S Auto Color Expert. Até ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+   "legenda": "Temos campeões! 🏆 Parabéns aos vencedores do Torneio de Natal:\n\n[Campeão e finalista de cada categoria, com o resultado da final]\n\nE o Torneio do Barril vai para [equipa], com [n] imperiais.\n\nObrigado a todos os atletas e visitantes que encheram o clube durante estes três dias, à Filipa Teixeira pelas fotos e ao nosso patrocinador oficial, P&S Auto Color Expert. Até ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
   {
    "data": "2026-12-06",
