@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T19:45:00+00:00",
+ "atualizado": "2026-12-02T09:26:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -125,7 +125,8 @@
    "tipo": "story",
    "titulo": "Jogos a decorrer (ao vivo)",
    "estado": "automatico",
-   "imagem": null
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
+   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
   },
   {
    "data": "2026-12-05",
@@ -150,7 +151,8 @@
    "tipo": "story",
    "titulo": "Jogos a decorrer (ao vivo)",
    "estado": "automatico",
-   "imagem": null
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
+   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
   },
   {
    "data": "2026-12-05",
@@ -191,7 +193,8 @@
    "tipo": "story",
    "titulo": "Jogos a decorrer (ao vivo)",
    "estado": "automatico",
-   "imagem": null
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
+   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
   },
   {
    "data": "2026-12-06",
