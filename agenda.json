@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T09:26:00+00:00",
+ "atualizado": "2026-12-02T12:14:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -31,7 +31,7 @@
    "hora": "18:30",
    "tipo": "post",
    "titulo": "3 erros na rede",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
    "legenda": "3 erros na rede que todos cometemos 🎾👉\n\nDesliza, guarda e envia ao teu parceiro de rede.\n\n#TomarPadel #Padel #DicasDePadel #Tomar #PadelPortugal",
    "imagens": [
@@ -47,7 +47,7 @@
    "hora": "10:00",
    "tipo": "story",
    "titulo": "Roleta (quartas)",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-roleta-story.png"
   },
   {
@@ -55,7 +55,7 @@
    "hora": "10:30",
    "tipo": "post",
    "titulo": "Fotógrafa do torneio",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png",
    "legenda": "Apresentamos a Filipa Teixeira, a fotógrafa do Torneio de Natal.\n\nDurante os três dias de torneio vai andar pelo clube a captar os melhores momentos, dentro e fora do campo. Por isso já sabem: sorriam, que ninguém escapa!\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
@@ -64,7 +64,7 @@
    "hora": "11:00",
    "tipo": "story",
    "titulo": "Fotógrafa do torneio",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-story.png"
   },
   {
@@ -107,7 +107,7 @@
    "hora": "10:00",
    "tipo": "post",
    "titulo": "Começa hoje",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png",
    "legenda": "É hoje! O Torneio de Natal arranca às 19:00 com os primeiros jogos:\n\nNo Mercy vs Infiltrados · Campo Jovem\nNo Name Team vs Chingordos · Campo PS Auto Color Expert\nBate que entra vs BetterAnos · Campo Cidade Templária\n\nE o Torneio do Barril também arranca hoje. A primeira ronda é de quem?\n\nBom torneio a todos os atletas e visitantes! Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
@@ -116,7 +116,7 @@
    "hora": "10:30",
    "tipo": "story",
    "titulo": "Começa hoje",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-story.png"
   },
   {
@@ -159,7 +159,7 @@
    "hora": "15:00",
    "tipo": "story",
    "titulo": "Torneio do Barril",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story.png"
   },
   {
@@ -226,7 +226,7 @@
    "hora": "10:00",
    "tipo": "story",
    "titulo": "Promo segundas",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-segundas-story-v2.png"
   },
   {
@@ -266,7 +266,7 @@
    "hora": "18:30",
    "tipo": "post",
    "titulo": "Novo site",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-post.png",
    "legenda": "Temos site novo: tomarpadel.pt\n\nTudo sobre o clube num só sítio: preços e horário, aulas para todos os níveis, torneios com resultados ao vivo e como chegar. O botão Reservar leva-te direto à TiePlayer para marcares o teu campo.\n\nVisita, guarda nos favoritos e diz-nos o que achas.\n\n#tomarpadel #padel #tomar #padeltomar"
   },
@@ -275,7 +275,7 @@
    "hora": "18:30",
    "tipo": "story",
    "titulo": "Novo site",
-   "estado": "por_agendar",
+   "estado": "agendado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-story.png"
   }
  ]
