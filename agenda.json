@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T12:14:00+00:00",
+ "atualizado": "2026-12-04T21:56:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -107,7 +107,7 @@
    "hora": "10:00",
    "tipo": "post",
    "titulo": "Começa hoje",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png",
    "legenda": "É hoje! O Torneio de Natal arranca às 19:00 com os primeiros jogos:\n\nNo Mercy vs Infiltrados · Campo Jovem\nNo Name Team vs Chingordos · Campo PS Auto Color Expert\nBate que entra vs BetterAnos · Campo Cidade Templária\n\nE o Torneio do Barril também arranca hoje. A primeira ronda é de quem?\n\nBom torneio a todos os atletas e visitantes! Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
@@ -116,7 +116,7 @@
    "hora": "10:30",
    "tipo": "story",
    "titulo": "Começa hoje",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-story.png"
   },
   {
@@ -124,9 +124,8 @@
    "hora": "22:00",
    "tipo": "story",
    "titulo": "Jogos a decorrer (ao vivo)",
-   "estado": "automatico",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
-   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
+   "estado": "agendado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sexta-22h.png"
   },
   {
    "data": "2026-12-05",
