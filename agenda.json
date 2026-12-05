@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T09:59:00+00:00",
+ "atualizado": "2026-12-05T12:57:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -140,7 +140,7 @@
    "hora": "10:00",
    "tipo": "post",
    "titulo": "Classificação, fim do 1.º dia",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia1-post.png",
    "legenda": "Assim ficou a classificação no fim do 1.º dia do Torneio de Natal 🎾\n\nAGORA VAI! lidera em Masculinos Avançado, No Name Team em Masculinos Iniciante, No Mercy em Mistos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Torneio do Barril, quem vai na frente é Tornado do Barril, com 56 imperiais.\n\nHoje há mais jogos. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
   },
@@ -149,7 +149,7 @@
    "hora": "12:00",
    "tipo": "post",
    "titulo": "Fotos do 1.º dia (carrossel)",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
    "imagens": [
     "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
@@ -170,9 +170,8 @@
    "hora": "13:00",
    "tipo": "story",
    "titulo": "Jogos a decorrer (ao vivo)",
-   "estado": "automatico",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
-   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
+   "estado": "agendado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sabado-13h.png"
   },
   {
    "data": "2026-12-05",
