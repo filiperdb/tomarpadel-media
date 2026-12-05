@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T16:02:00+00:00",
+ "atualizado": "2026-12-05T19:42:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -190,6 +190,23 @@
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-sab16h-story.png"
   },
   {
+   "data": "2026-12-05",
+   "hora": "20:00",
+   "tipo": "post",
+   "titulo": "Sorteio NOX (amanhã 15:30)",
+   "estado": "agendado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-post.png",
+   "legenda": "Amanhã há sorteio no Torneio de Natal 🎁\n\nÀs 15:30, no clube, sorteamos uma NOX AT10 Pro Cup Soft by Agustín Tapia entre todos os inscritos no torneio.\n\nApareçam, que o sorteio é ao vivo!\n\n#tomarpadel #padel #torneiodenatal #nox #tomar"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "20:00",
+   "tipo": "story",
+   "titulo": "Sorteio NOX (amanhã 15:30)",
+   "estado": "agendado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story.png"
+  },
+  {
    "data": "2026-12-06",
    "hora": "01:00",
    "tipo": "story",
@@ -205,6 +222,14 @@
    "estado": "automatico",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ex-azul-post.png",
    "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia.\n\n[Quem está a caminho da final em cada categoria, preenchido com os resultados reais]\n\nNo Barril, [equipa] lidera com [n] imperiais. Ainda há tempo para dar a volta 🍺\n\nAs finais são hoje à tarde. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "11:00",
+   "tipo": "story",
+   "titulo": "Sorteio NOX (é hoje)",
+   "estado": "agendado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story-hoje.png"
   },
   {
    "data": "2026-12-06",
