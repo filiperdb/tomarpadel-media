@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T13:06:00+00:00",
+ "atualizado": "2026-12-05T16:02:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -178,7 +178,7 @@
    "hora": "15:00",
    "tipo": "story",
    "titulo": "Torneio do Barril",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story.png"
   },
   {
@@ -186,8 +186,8 @@
    "hora": "16:00",
    "tipo": "story",
    "titulo": "Classificação atual",
-   "estado": "automatico",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ex-azul-story16.png"
+   "estado": "publicado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-sab16h-story.png"
   },
   {
    "data": "2026-12-06",
