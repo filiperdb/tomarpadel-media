@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T19:18:46+00:00",
+  "atualizado": "2026-12-06T19:38:53+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -307,7 +307,7 @@
       "hora": "19:30",
       "tipo": "post",
       "titulo": "Campeões do Torneio de Natal (carrossel)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-01-capa.jpg",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-01-capa.jpg",
@@ -323,7 +323,7 @@
       "hora": "19:31",
       "tipo": "story",
       "titulo": "Campeões (capa + 4 categorias)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story.png",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story.png",
