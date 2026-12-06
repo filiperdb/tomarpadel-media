@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T11:09:07+00:00",
+  "atualizado": "2026-12-06T11:12:27+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -291,9 +291,10 @@
       "data": "2026-12-06",
       "hora": "14:30",
       "tipo": "story",
-      "titulo": "Fases finais",
+      "titulo": "Classificação antes das finais",
       "estado": "automatico",
-      "imagem": null
+      "imagem": null,
+      "nota": "Gerado na hora com a classificação final da fase de grupos. Sai às 14:30, ou às 15:00 se ainda houver jogos de grupo a decorrer."
     },
     {
       "data": "2026-12-06",
