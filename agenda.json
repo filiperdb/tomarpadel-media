@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T12:52:07+00:00",
+  "atualizado": "2026-12-06T14:31:25+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -299,9 +299,8 @@
       "hora": "14:30",
       "tipo": "story",
       "titulo": "Classificação antes das finais",
-      "estado": "automatico",
-      "imagem": null,
-      "nota": "Gerado na hora com a classificação final da fase de grupos. Sai às 14:30, ou às 15:00 se ainda houver jogos de grupo a decorrer."
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-antes-finais-story.png"
     },
     {
       "data": "2026-12-06",
