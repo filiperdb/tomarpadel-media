@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T11:55:58+00:00",
+  "atualizado": "2026-12-06T12:04:49+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -283,7 +283,7 @@
       "hora": "12:00",
       "tipo": "story",
       "titulo": "Jogos a decorrer (ao vivo)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-domingo-12h.png"
     },
     {
