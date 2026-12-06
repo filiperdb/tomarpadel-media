@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T01:44:00+00:00",
+ "atualizado": "2026-12-06T10:38:00+00:00",
  "itens": [
   {
    "data": "2026-12-01",
@@ -219,9 +219,17 @@
    "hora": "10:00",
    "tipo": "post",
    "titulo": "Classificação, fim do 2.º dia",
-   "estado": "agendado",
+   "estado": "publicado",
    "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia2-post.png",
    "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia 🎾\n\nVai que é tua! já fechou a fase de grupos em 1.º nos Mistos Avançado. Os Mancos lideram em Masculinos Iniciante, AGORA VAI! em Masculinos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Barril, Tornado do Barril vai muito à frente com 306 imperiais. Ainda há tempo para dar a volta 🍺\n\nHoje é dia de finais. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "10:37",
+   "tipo": "story",
+   "titulo": "Entrega de prémios do Barril (15:00)",
+   "estado": "publicado",
+   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/entrega-premios-barril-story.png"
   },
   {
    "data": "2026-12-06",
