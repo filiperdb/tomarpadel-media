@@ -1,334 +1,373 @@
 {
- "atualizado": "2026-12-06T10:38:00+00:00",
- "itens": [
-  {
-   "data": "2026-12-01",
-   "hora": "10:00",
-   "tipo": "story",
-   "titulo": "Agenda de dezembro",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/calendarios/eventos-dezembro-story.png"
-  },
-  {
-   "data": "2026-12-01",
-   "hora": "10:36",
-   "tipo": "post",
-   "titulo": "Resultados ao vivo",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-post.png",
-   "legenda": "Queremos tornar a vossa experiência no Torneio de Natal ainda melhor.\n\nA partir de agora podem acompanhar tudo ao vivo no telemóvel: resultados, próximos jogos em cada campo, calendário e classificação dos grupos. Em \"Segue a tua equipa\" vês logo o teu próximo jogo e a tua posição.\n\ntomarpadel.pt/torneio/natal-2026 (ou aponta a câmara ao QR code da imagem)\n\nNo clube, junto à mesa da prova, vai estar também a televisão com os jogos a decorrer.\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-01",
-   "hora": "10:39",
-   "tipo": "story",
-   "titulo": "Resultados ao vivo",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-story.png"
-  },
-  {
-   "data": "2026-12-01",
-   "hora": "18:30",
-   "tipo": "post",
-   "titulo": "3 erros na rede",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
-   "legenda": "3 erros na rede que todos cometemos 🎾👉\n\nDesliza, guarda e envia ao teu parceiro de rede.\n\n#TomarPadel #Padel #DicasDePadel #Tomar #PadelPortugal",
-   "imagens": [
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-2.png",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-3.png",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-4.png",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-5.png"
-   ]
-  },
-  {
-   "data": "2026-12-02",
-   "hora": "10:00",
-   "tipo": "story",
-   "titulo": "Roleta (quartas)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-roleta-story.png"
-  },
-  {
-   "data": "2026-12-02",
-   "hora": "10:30",
-   "tipo": "post",
-   "titulo": "Fotógrafa do torneio",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png",
-   "legenda": "Apresentamos a Filipa Teixeira, a fotógrafa do Torneio de Natal.\n\nDurante os três dias de torneio vai andar pelo clube a captar os melhores momentos, dentro e fora do campo. Por isso já sabem: sorriam, que ninguém escapa!\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-02",
-   "hora": "11:00",
-   "tipo": "story",
-   "titulo": "Fotógrafa do torneio",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-story.png"
-  },
-  {
-   "data": "2026-12-02",
-   "hora": "18:30",
-   "tipo": "post",
-   "titulo": "Bingo do padel",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/bingo-padel.png",
-   "legenda": "Bingo do padel 🎾😂\n\nQuantas fizeste no último jogo? Conta nos comentários e marca o teu parceiro, ele sabe quais foram 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
-  },
-  {
-   "data": "2026-12-03",
-   "hora": "10:30",
-   "tipo": "post",
-   "titulo": "Torneio do Barril",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post-v3.png",
-   "legenda": "Torneio do Barril, powered by Carlsberg.\n\nDurante o Torneio de Natal há uma segunda competição: a equipa que beber mais imperiais ganha. As equipas são as mesmas do torneio.\n\nSempre que pedirem ao balcão, digam o nome da vossa equipa para as imperiais ficarem registadas. A classificação vai sendo atualizada no separador Barril, em tomarpadel.pt/torneio/natal-2026 (a imagem mostra um exemplo).\n\nBebam com responsabilidade.\n\n#tomarpadel #padel #torneiodenatal #carlsberg #tomar"
-  },
-  {
-   "data": "2026-12-03",
-   "hora": "11:00",
-   "tipo": "story",
-   "titulo": "Torneio do Barril",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story-v3.png"
-  },
-  {
-   "data": "2026-12-03",
-   "hora": "18:30",
-   "tipo": "post",
-   "titulo": "Meme de Natal",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png",
-   "legenda": "No Natal, o teu parceiro dá-te uma prenda. Em vez de culpas 🎁😅\n\nPelo menos durante o torneio. Marca o teu parceiro 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
-  },
-  {
-   "data": "2026-12-04",
-   "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Começa hoje",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png",
-   "legenda": "É hoje! O Torneio de Natal arranca às 19:00 com os primeiros jogos:\n\nNo Mercy vs Infiltrados · Campo Jovem\nNo Name Team vs Chingordos · Campo PS Auto Color Expert\nBate que entra vs BetterAnos · Campo Cidade Templária\n\nE o Torneio do Barril também arranca hoje. A primeira ronda é de quem?\n\nBom torneio a todos os atletas e visitantes! Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-04",
-   "hora": "10:30",
-   "tipo": "story",
-   "titulo": "Começa hoje",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-story.png"
-  },
-  {
-   "data": "2026-12-04",
-   "hora": "22:00",
-   "tipo": "story",
-   "titulo": "Jogos a decorrer (ao vivo)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sexta-22h.png"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "01:00",
-   "tipo": "story",
-   "titulo": "Classificação, fim do 1.º dia",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia1-story.png"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Classificação, fim do 1.º dia",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia1-post.png",
-   "legenda": "Assim ficou a classificação no fim do 1.º dia do Torneio de Natal 🎾\n\nAGORA VAI! lidera em Masculinos Avançado, No Name Team em Masculinos Iniciante, No Mercy em Mistos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Torneio do Barril, quem vai na frente é Tornado do Barril, com 56 imperiais.\n\nHoje há mais jogos. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "12:00",
-   "tipo": "post",
-   "titulo": "Fotos do 1.º dia (carrossel)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
-   "imagens": [
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-02-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-03-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-04-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-05-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-06-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-07-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-08-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-09-tp.jpg",
-    "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-10-tp.jpg"
-   ],
-   "legenda": "O 1.º dia do Torneio de Natal foi assim 🎄\n\nBons jogos, bancada cheia, imperiais a contar para o Barril e muito bom ambiente até tarde. Obrigado a todos os atletas e a quem nos veio visitar!\n\nHoje há mais. Acompanha os resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n📸 Filipa Teixeira\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "13:00",
-   "tipo": "story",
-   "titulo": "Jogos a decorrer (ao vivo)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sabado-13h.png"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "15:00",
-   "tipo": "story",
-   "titulo": "Torneio do Barril",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story.png"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "16:00",
-   "tipo": "story",
-   "titulo": "Classificação atual",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-sab16h-story.png"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "20:00",
-   "tipo": "post",
-   "titulo": "Sorteio NOX (amanhã 15:30)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-post.png",
-   "legenda": "Amanhã há sorteio no Torneio de Natal 🎁\n\nÀs 15:30, no clube, sorteamos uma NOX AT10 Pro Cup Soft by Agustín Tapia entre todos os inscritos no torneio.\n\nApareçam, que o sorteio é ao vivo!\n\n#tomarpadel #padel #torneiodenatal #nox #tomar"
-  },
-  {
-   "data": "2026-12-05",
-   "hora": "20:00",
-   "tipo": "story",
-   "titulo": "Sorteio NOX (amanhã 15:30)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story.png"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "01:00",
-   "tipo": "story",
-   "titulo": "Classificação, fim do 2.º dia",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia2-story.png"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Classificação, fim do 2.º dia",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia2-post.png",
-   "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia 🎾\n\nVai que é tua! já fechou a fase de grupos em 1.º nos Mistos Avançado. Os Mancos lideram em Masculinos Iniciante, AGORA VAI! em Masculinos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Barril, Tornado do Barril vai muito à frente com 306 imperiais. Ainda há tempo para dar a volta 🍺\n\nHoje é dia de finais. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "10:37",
-   "tipo": "story",
-   "titulo": "Entrega de prémios do Barril (15:00)",
-   "estado": "publicado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/entrega-premios-barril-story.png"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "11:00",
-   "tipo": "story",
-   "titulo": "Sorteio NOX (é hoje)",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story-hoje.png"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "12:00",
-   "tipo": "story",
-   "titulo": "Jogos a decorrer (ao vivo)",
-   "estado": "automatico",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
-   "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "14:30",
-   "tipo": "story",
-   "titulo": "Fases finais",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "19:30",
-   "tipo": "post",
-   "titulo": "Vencedores",
-   "estado": "automatico",
-   "imagem": null,
-   "legenda": "Temos campeões! 🏆 Parabéns aos vencedores do Torneio de Natal:\n\n[Campeão e finalista de cada categoria, com o resultado da final]\n\nE o Torneio do Barril vai para [equipa], com [n] imperiais.\n\nObrigado a todos os atletas e visitantes que encheram o clube durante estes três dias e ao nosso patrocinador oficial, P&S Auto Color Expert. Até ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "19:30",
-   "tipo": "story",
-   "titulo": "Vencedores",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-07",
-   "hora": "10:00",
-   "tipo": "story",
-   "titulo": "Promo segundas",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-segundas-story-v2.png"
-  },
-  {
-   "data": "2026-12-07",
-   "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Classificação final, Torneio de Natal",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-07",
-   "hora": "10:00",
-   "tipo": "story",
-   "titulo": "Classificação final, Torneio de Natal",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-07",
-   "hora": "17:30",
-   "tipo": "post",
-   "titulo": "Vencedor do Torneio do Barril",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-07",
-   "hora": "17:30",
-   "tipo": "story",
-   "titulo": "Vencedor do Torneio do Barril",
-   "estado": "automatico",
-   "imagem": null
-  },
-  {
-   "data": "2026-12-08",
-   "hora": "18:30",
-   "tipo": "post",
-   "titulo": "Novo site",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-post.png",
-   "legenda": "Temos site novo: tomarpadel.pt\n\nTudo sobre o clube num só sítio: preços e horário, aulas para todos os níveis, torneios com resultados ao vivo e como chegar. O botão Reservar leva-te direto à TiePlayer para marcares o teu campo.\n\nVisita, guarda nos favoritos e diz-nos o que achas.\n\n#tomarpadel #padel #tomar #padeltomar"
-  },
-  {
-   "data": "2026-12-08",
-   "hora": "18:30",
-   "tipo": "story",
-   "titulo": "Novo site",
-   "estado": "agendado",
-   "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-story.png"
-  }
- ]
+  "atualizado": "2026-12-06T11:05:27+00:00",
+  "itens": [
+    {
+      "data": "2026-12-01",
+      "hora": "10:00",
+      "tipo": "story",
+      "titulo": "Agenda de dezembro",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/calendarios/eventos-dezembro-story.png"
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "10:36",
+      "tipo": "post",
+      "titulo": "Resultados ao vivo",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-post.png",
+      "legenda": "Queremos tornar a vossa experiência no Torneio de Natal ainda melhor.\n\nA partir de agora podem acompanhar tudo ao vivo no telemóvel: resultados, próximos jogos em cada campo, calendário e classificação dos grupos. Em \"Segue a tua equipa\" vês logo o teu próximo jogo e a tua posição.\n\ntomarpadel.pt/torneio/natal-2026 (ou aponta a câmara ao QR code da imagem)\n\nNo clube, junto à mesa da prova, vai estar também a televisão com os jogos a decorrer.\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "10:39",
+      "tipo": "story",
+      "titulo": "Resultados ao vivo",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/app-torneio-natal-story.png"
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "3 erros na rede",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
+      "legenda": "3 erros na rede que todos cometemos 🎾👉\n\nDesliza, guarda e envia ao teu parceiro de rede.\n\n#TomarPadel #Padel #DicasDePadel #Tomar #PadelPortugal",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-1.png",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-2.png",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-3.png",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-4.png",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/rede/rede-5.png"
+      ]
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "10:00",
+      "tipo": "story",
+      "titulo": "Roleta (quartas)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-roleta-story.png"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "10:30",
+      "tipo": "post",
+      "titulo": "Fotógrafa do torneio",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-post.png",
+      "legenda": "Apresentamos a Filipa Teixeira, a fotógrafa do Torneio de Natal.\n\nDurante os três dias de torneio vai andar pelo clube a captar os melhores momentos, dentro e fora do campo. Por isso já sabem: sorriam, que ninguém escapa!\n\nTorneio de Natal · 4, 5 e 6 de dezembro\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "11:00",
+      "tipo": "story",
+      "titulo": "Fotógrafa do torneio",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotografa-torneio-natal-story.png"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Bingo do padel",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/bingo-padel.png",
+      "legenda": "Bingo do padel 🎾😂\n\nQuantas fizeste no último jogo? Conta nos comentários e marca o teu parceiro, ele sabe quais foram 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "10:30",
+      "tipo": "post",
+      "titulo": "Torneio do Barril",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-post-v3.png",
+      "legenda": "Torneio do Barril, powered by Carlsberg.\n\nDurante o Torneio de Natal há uma segunda competição: a equipa que beber mais imperiais ganha. As equipas são as mesmas do torneio.\n\nSempre que pedirem ao balcão, digam o nome da vossa equipa para as imperiais ficarem registadas. A classificação vai sendo atualizada no separador Barril, em tomarpadel.pt/torneio/natal-2026 (a imagem mostra um exemplo).\n\nBebam com responsabilidade.\n\n#tomarpadel #padel #torneiodenatal #carlsberg #tomar"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "11:00",
+      "tipo": "story",
+      "titulo": "Torneio do Barril",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story-v3.png"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Meme de Natal",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/posts/meme-natal.png",
+      "legenda": "No Natal, o teu parceiro dá-te uma prenda. Em vez de culpas 🎁😅\n\nPelo menos durante o torneio. Marca o teu parceiro 👇\n\n#TomarPadel #Padel #Tomar #PadelPortugal"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "10:00",
+      "tipo": "post",
+      "titulo": "Começa hoje",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-post.png",
+      "legenda": "É hoje! O Torneio de Natal arranca às 19:00 com os primeiros jogos:\n\nNo Mercy vs Infiltrados · Campo Jovem\nNo Name Team vs Chingordos · Campo PS Auto Color Expert\nBate que entra vs BetterAnos · Campo Cidade Templária\n\nE o Torneio do Barril também arranca hoje. A primeira ronda é de quem?\n\nBom torneio a todos os atletas e visitantes! Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "10:30",
+      "tipo": "story",
+      "titulo": "Começa hoje",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-comeca-hoje-story.png"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "22:00",
+      "tipo": "story",
+      "titulo": "Jogos a decorrer (ao vivo)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sexta-22h.png"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "01:00",
+      "tipo": "story",
+      "titulo": "Classificação, fim do 1.º dia",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia1-story.png"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "10:00",
+      "tipo": "post",
+      "titulo": "Classificação, fim do 1.º dia",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia1-post.png",
+      "legenda": "Assim ficou a classificação no fim do 1.º dia do Torneio de Natal 🎾\n\nAGORA VAI! lidera em Masculinos Avançado, No Name Team em Masculinos Iniciante, No Mercy em Mistos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Torneio do Barril, quem vai na frente é Tornado do Barril, com 56 imperiais.\n\nHoje há mais jogos. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "12:00",
+      "tipo": "post",
+      "titulo": "Fotos do 1.º dia (carrossel)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-01-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-02-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-03-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-04-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-05-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-06-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-07-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-08-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-09-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia1/dia1-10-tp.jpg"
+      ],
+      "legenda": "O 1.º dia do Torneio de Natal foi assim 🎄\n\nBons jogos, bancada cheia, imperiais a contar para o Barril e muito bom ambiente até tarde. Obrigado a todos os atletas e a quem nos veio visitar!\n\nHoje há mais. Acompanha os resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\n📸 Filipa Teixeira\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "13:00",
+      "tipo": "story",
+      "titulo": "Jogos a decorrer (ao vivo)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-sabado-13h.png"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "15:00",
+      "tipo": "story",
+      "titulo": "Torneio do Barril",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/torneio-barril-story.png"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "16:00",
+      "tipo": "story",
+      "titulo": "Classificação atual",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-sab16h-story.png"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "20:00",
+      "tipo": "post",
+      "titulo": "Sorteio NOX (amanhã 15:30)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-post.png",
+      "legenda": "Amanhã há sorteio no Torneio de Natal 🎁\n\nÀs 15:30, no clube, sorteamos uma NOX AT10 Pro Cup Soft by Agustín Tapia entre todos os inscritos no torneio.\n\nApareçam, que o sorteio é ao vivo!\n\n#tomarpadel #padel #torneiodenatal #nox #tomar"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "20:00",
+      "tipo": "story",
+      "titulo": "Sorteio NOX (amanhã 15:30)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "01:00",
+      "tipo": "story",
+      "titulo": "Classificação, fim do 2.º dia",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia2-story.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "10:00",
+      "tipo": "post",
+      "titulo": "Classificação, fim do 2.º dia",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-dia2-post.png",
+      "legenda": "Fim do 2.º dia do Torneio de Natal: esta é a classificação antes do último dia 🎾\n\nVai que é tua! já fechou a fase de grupos em 1.º nos Mistos Avançado. Os Mancos lideram em Masculinos Iniciante, AGORA VAI! em Masculinos Avançado e Reis do Vidro em Mistos Iniciante.\n\nNo Barril, Tornado do Barril vai muito à frente com 306 imperiais. Ainda há tempo para dar a volta 🍺\n\nHoje é dia de finais. Resultados ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "10:37",
+      "tipo": "story",
+      "titulo": "Entrega de prémios do Barril (15:00)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/entrega-premios-barril-story.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "11:00",
+      "tipo": "story",
+      "titulo": "Sorteio NOX (é hoje)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/sorteio-story-hoje.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "12:00",
+      "tipo": "story",
+      "titulo": "Jogos a decorrer (ao vivo)",
+      "estado": "automatico",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
+      "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "13:00",
+      "tipo": "post",
+      "titulo": "Fotos do 2.º dia (carrossel)",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-01-tp.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-01-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-02-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-03-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-04-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-05-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-06-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-07-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-08-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-09-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-10-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-11-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-12-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-13-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-14-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-15-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-16-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-17-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-18-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-19-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-20-tp.jpg"
+      ],
+      "legenda": "O 2.º dia do Torneio de Natal foi assim 🎾\n\nUm sábado cheio de jogos, sorrisos em campo e bancada animada do início ao fim. Obrigado a todos os atletas e a quem passou pelo clube!\n\nHoje é dia de finais. Acompanha tudo ao vivo em tomarpadel.pt/torneio/natal-2026\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "13:05",
+      "tipo": "story",
+      "titulo": "Fotos do 2.º dia (bastidores)",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2-story.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "14:30",
+      "tipo": "story",
+      "titulo": "Fases finais",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "19:30",
+      "tipo": "post",
+      "titulo": "Vencedores",
+      "estado": "automatico",
+      "imagem": null,
+      "legenda": "Temos campeões! 🏆 Parabéns aos vencedores do Torneio de Natal:\n\n[Campeão e finalista de cada categoria, com o resultado da final]\n\nE o Torneio do Barril vai para [equipa], com [n] imperiais.\n\nObrigado a todos os atletas e visitantes que encheram o clube durante estes três dias e ao nosso patrocinador oficial, P&S Auto Color Expert. Até ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "19:30",
+      "tipo": "story",
+      "titulo": "Vencedores",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "10:00",
+      "tipo": "story",
+      "titulo": "Promo segundas",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-11/stories/promo-segundas-story-v2.png"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "10:00",
+      "tipo": "post",
+      "titulo": "Classificação final, Torneio de Natal",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "10:00",
+      "tipo": "story",
+      "titulo": "Classificação final, Torneio de Natal",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "17:30",
+      "tipo": "post",
+      "titulo": "Vencedor do Torneio do Barril",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "17:30",
+      "tipo": "story",
+      "titulo": "Vencedor do Torneio do Barril",
+      "estado": "automatico",
+      "imagem": null
+    },
+    {
+      "data": "2026-12-08",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Novo site",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-post.png",
+      "legenda": "Temos site novo: tomarpadel.pt\n\nTudo sobre o clube num só sítio: preços e horário, aulas para todos os níveis, torneios com resultados ao vivo e como chegar. O botão Reservar leva-te direto à TiePlayer para marcares o teu campo.\n\nVisita, guarda nos favoritos e diz-nos o que achas.\n\n#tomarpadel #padel #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-08",
+      "hora": "18:30",
+      "tipo": "story",
+      "titulo": "Novo site",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-story.png"
+    }
+  ]
 }
