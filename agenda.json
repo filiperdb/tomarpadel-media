@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T14:31:25+00:00",
+  "atualizado": "2026-12-06T19:18:46+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -306,18 +306,32 @@
       "data": "2026-12-06",
       "hora": "19:30",
       "tipo": "post",
-      "titulo": "Vencedores",
-      "estado": "automatico",
-      "imagem": null,
-      "legenda": "Temos campeões! 🏆 Parabéns aos vencedores do Torneio de Natal:\n\n[Campeão e finalista de cada categoria, com o resultado da final]\n\nE o Torneio do Barril vai para [equipa], com [n] imperiais.\n\nObrigado a todos os atletas e visitantes que encheram o clube durante estes três dias e ao nosso patrocinador oficial, P&S Auto Color Expert. Até ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+      "titulo": "Campeões do Torneio de Natal (carrossel)",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-01-capa.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-01-capa.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-02-ma.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-03-mi.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-04-mav.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-05-mi_mistos.jpg"
+      ],
+      "legenda": "Temos campeões! 🏆\n\nMasculinos Avançado: AGORA VAI!\nMasculinos Iniciante: Tornado do Barril\nMistos Avançado: Vai que é tua!\nMistos Iniciante: Dupla Falta\n\nParabéns aos vencedores e obrigado a todos os atletas, ao público e a quem fez deste Torneio de Natal um fim de semana incrível.\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
     },
     {
       "data": "2026-12-06",
-      "hora": "19:30",
+      "hora": "19:31",
       "tipo": "story",
-      "titulo": "Vencedores",
-      "estado": "automatico",
-      "imagem": null
+      "titulo": "Campeões (capa + 4 categorias)",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story.png",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story.png",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story-1-ma.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story-2-mi.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story-3-mav.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/vencedores/vencedores-story-4-mi_mistos.jpg"
+      ]
     },
     {
       "data": "2026-12-07",
