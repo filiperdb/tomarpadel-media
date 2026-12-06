@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T11:05:27+00:00",
+  "atualizado": "2026-12-06T11:09:07+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -241,19 +241,10 @@
     },
     {
       "data": "2026-12-06",
-      "hora": "12:00",
-      "tipo": "story",
-      "titulo": "Jogos a decorrer (ao vivo)",
-      "estado": "automatico",
-      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
-      "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "13:00",
+      "hora": "11:08",
       "tipo": "post",
       "titulo": "Fotos do 2.º dia (carrossel)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-01-tp.jpg",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2/dia2-01-tp.jpg",
@@ -281,11 +272,20 @@
     },
     {
       "data": "2026-12-06",
-      "hora": "13:05",
+      "hora": "11:08",
       "tipo": "story",
       "titulo": "Fotos do 2.º dia (bastidores)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia2-story.png"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "12:00",
+      "tipo": "story",
+      "titulo": "Jogos a decorrer (ao vivo)",
+      "estado": "automatico",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/ao-vivo-tv-exemplo-story.png",
+      "nota": "Imagem de exemplo; gerada na hora com os jogos reais e publicada com sticker de link."
     },
     {
       "data": "2026-12-06",
