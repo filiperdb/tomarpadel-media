@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T19:38:53+00:00",
+  "atualizado": "2026-12-07T09:47:35+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -346,16 +346,17 @@
       "hora": "10:00",
       "tipo": "post",
       "titulo": "Classificação final, Torneio de Natal",
-      "estado": "automatico",
-      "imagem": null
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-final-post.png",
+      "legenda": "Classificação final do Torneio de Natal 🏆\n\nTrês dias de padel, 4 categorias e muita animação no clube. Obrigado a todos os atletas, a quem nos visitou e ao nosso patrocinador oficial P&S Auto Color Expert.\n\nTodos os resultados em tomarpadel.pt/torneio/natal-2026\n\nAté ao próximo torneio!\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
     },
     {
       "data": "2026-12-07",
-      "hora": "10:00",
+      "hora": "10:02",
       "tipo": "story",
       "titulo": "Classificação final, Torneio de Natal",
-      "estado": "automatico",
-      "imagem": null
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/classificacao-final-story.png"
     },
     {
       "data": "2026-12-07",
