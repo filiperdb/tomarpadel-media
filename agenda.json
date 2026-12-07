@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T17:38:48+00:00",
+  "atualizado": "2026-12-07T18:41:47+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -374,6 +374,37 @@
       "titulo": "Vencedor do Torneio do Barril",
       "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/barril-vencedor-story.png"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "19:30",
+      "tipo": "post",
+      "titulo": "Fotos do 3.º dia (carrossel)",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-01-tp.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-01-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-02-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-03-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-04-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-05-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-06-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-07-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-08-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-09-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-10-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-11-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-12-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-13-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-14-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-15-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-16-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-17-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-18-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-19-tp.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-20-tp.jpg"
+      ],
+      "legenda": "O último dia do Torneio de Natal foi assim 🏆\n\nFinais, celebrações, o Barril e o sorteio da raquete. Um domingo para recordar no clube. Obrigado a todos os atletas e a quem nos acompanhou durante os três dias!\n\nPatrocinador oficial: P&S Auto Color Expert · Torneio do Barril powered by Carlsberg\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
     },
     {
       "data": "2026-12-08",
