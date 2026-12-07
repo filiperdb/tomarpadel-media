@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T10:09:05+00:00",
+  "atualizado": "2026-12-07T17:17:02+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -363,16 +363,17 @@
       "hora": "17:30",
       "tipo": "post",
       "titulo": "Vencedor do Torneio do Barril",
-      "estado": "automatico",
-      "imagem": null
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/barril-vencedor-post.png",
+      "legenda": "O barril tem dono 🍺\n\nOs Tornado do Barril fizeram jus ao nome e venceram o Torneio do Barril com 406 imperiais. Parabéns, campeões da bancada e do campo!\n\nObrigado à Carlsberg por estar connosco neste Torneio de Natal e a todas as equipas que entraram na competição.\n\nBebam com responsabilidade.\n\n#tomarpadel #padel #torneiodenatal #carlsberg #tomar"
     },
     {
       "data": "2026-12-07",
-      "hora": "17:30",
+      "hora": "17:31",
       "tipo": "story",
       "titulo": "Vencedor do Torneio do Barril",
-      "estado": "automatico",
-      "imagem": null
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/barril-vencedor-story.png"
     },
     {
       "data": "2026-12-08",
