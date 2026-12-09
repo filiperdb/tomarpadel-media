@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07T18:41:47+00:00",
+  "atualizado": "2026-12-09T10:32:54+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -380,7 +380,7 @@
       "hora": "19:30",
       "tipo": "post",
       "titulo": "Fotos do 3.º dia (carrossel)",
-      "estado": "agendado",
+      "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-01-tp.jpg",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/fotos-dia3/dia3-01-tp.jpg",
