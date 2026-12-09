@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T10:32:54+00:00",
+  "atualizado": "2026-12-09T10:37:13+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -422,6 +422,15 @@
       "titulo": "Novo site",
       "estado": "agendado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/site/site-tomarpadel-story.png"
+    },
+    {
+      "data": "2026-12-09",
+      "hora": "19:00",
+      "tipo": "reel",
+      "titulo": "Reel do Torneio de Natal",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/reel/capa-reel.jpg",
+      "legenda": "São os atletas que fazem um clube. 🤍\n\nDurante três dias, o TomarPadel encheu-se de jogos, abraços, gargalhadas e daquela energia que só vocês sabem trazer. Houve vitórias e derrotas, mas o que fica é ver tanta gente junta, dentro e fora do campo, a fazer deste clube uma casa.\n\nObrigado a cada atleta, a cada família e amigo que veio apoiar, e ao nosso patrocinador oficial P&S Auto Color Expert. Este Torneio de Natal foi vosso.\n\nAté ao próximo. 🎄\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
     }
   ]
 }
