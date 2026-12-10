@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T16:47:43+00:00",
+  "atualizado": "2026-12-10T17:42:33+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -431,6 +431,30 @@
       "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/torneio-natal/reel/capa-reel.jpg",
       "legenda": "São os atletas que fazem um clube. 🤍\n\nDurante três dias, o TomarPadel encheu-se de jogos, abraços, gargalhadas e daquela energia que só vocês sabem trazer. Houve vitórias e derrotas, mas o que fica é ver tanta gente junta, dentro e fora do campo, a fazer deste clube uma casa.\n\nObrigado a cada atleta, a cada família e amigo que veio apoiar, e ao nosso patrocinador oficial P&S Auto Color Expert. Este Torneio de Natal foi vosso.\n\nAté ao próximo. 🎄\n\n#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+    },
+    {
+      "data": "2026-12-10",
+      "hora": "17:42",
+      "tipo": "post",
+      "titulo": "Gamecard: prenda de Natal",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/posts/vale-natal-gamecard.jpg",
+      "legenda": "Ainda à procura da prenda certa? 🎁\n\nEste Natal, oferece padel. O gamecard de 10 jogos custa 65€ e é a prenda perfeita para quem já joga ou para quem anda a pensar começar.\n\nÀ venda no balcão do clube.\n\n#TomarPadel #Padel #Tomar #PrendaDeNatal #Natal"
+    },
+    {
+      "data": "2026-12-11",
+      "hora": "12:00",
+      "tipo": "carrossel",
+      "titulo": "Nova mesa de snooker",
+      "estado": "agendado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-01.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-01.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-02.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-03.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-04.jpg"
+      ],
+      "legenda": "Há novidades no clube 🎱\n\nA nova mesa de snooker já chegou e está à vossa espera. Antes ou depois do jogo, a desafiar os amigos enquanto esperam pelo campo, ou só para prolongar o convívio, agora há mais uma razão para ficar no TomarPadel.\n\nQuem é que lança o primeiro desafio?\n\n#TomarPadel #Padel #Tomar #Snooker #Clube"
     }
   ]
 }
