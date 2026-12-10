@@ -1,0 +1,15 @@
+{
+  "slug": "natal-2026",
+  "nome": "Torneio de Natal",
+  "subtitulo": "Especial Equipas · 4 categorias",
+  "formato": "equipas",
+  "cor": "#c8102e",
+  "pontos_vitoria": 2,
+  "passam_final": 2,
+  "campos": ["Campo PS Auto Color Expert", "Campo Jovem", "Campo Cidade Templária"],
+  "cores_categorias": {"Masculinos Avançado": "#12ACE3", "Masculinos Iniciante": "#E88A1E", "Mistos Avançado": "#8B5CF6", "Mistos Iniciante": "#22A86B"},
+  "patrocinador": {"nome": "P&S Auto Color Expert", "logo_branco": "ps-auto-branco.png", "logo_azul": "ps-auto-azul.png"},
+  "barril": {"ativo": true, "marca": "Carlsberg", "logo_branco": "carlsberg-branco.png", "logo_cor": "carlsberg-cor.png"},
+  "foto_atletas": "atletas-duotone-natal.png",
+  "hashtags": "#tomarpadel #padel #torneiodenatal #tomar #padeltomar"
+}

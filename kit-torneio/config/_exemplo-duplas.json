@@ -1,0 +1,13 @@
+{
+  "slug": "natal-2026",
+  "nome": "Torneio da Primavera",
+  "subtitulo": "Duplas · 4 categorias",
+  "formato": "duplas",
+  "cor": "#0f8a5f",
+  "pontos_vitoria": 2,
+  "passam_final": 2,
+  "campos": ["Campo PS Auto Color Expert", "Campo Jovem", "Campo Cidade Templária"],
+  "patrocinador": null,
+  "barril": {"ativo": false},
+  "hashtags": "#tomarpadel #padel #tomar #padeltomar"
+}
