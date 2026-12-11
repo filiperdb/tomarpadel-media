@@ -1,6 +1,6 @@
 R=[("Roll up","na entrada","Roll up da marca em zona de passagem do clube, junto à entrada e à loja de equipamento.","400€","+ IVA",0),
 ("Patrocínio","parede L","Lona de grande formato aplicada na parede do clube, visível de dentro dos campos e da zona de convívio.","500€","+ IVA",0),
-("Publicidade","de campo","Nome da marca no campo e branding nos vidros. O campo passa a ser identificado pela marca nas reservas, na comunicação e nos torneios.","1500€","+ IVA",1),
+("Publicidade","de campo","Nome da marca no campo e branding nos vidros. O campo passa a ser identificado pela marca nas reservas, na comunicação e nos torneios.<br><b style=\"color:#bfd84a;opacity:1\">Disponível para 2027: Campo 3, atual Cidade Templária.</b>","1500€","+ IVA",1),
 ("Entradas","dos campos","Branding nas entradas dos campos: o ponto por onde passa todo o jogador, em todos os jogos.","500€","+ IVA",0),
 ("Patrocínio","de equipas","Naming e marca no equipamento de jogo de todas as equipas do clube, ao longo da Liga de Clubes, dentro e fora de Tomar.","900€","+ IVA",0),
 ("Patrocínio","de torneio","Branding no torneio: roll ups, bandeiras e presença na comunicação do evento. Em alternativa, prémios ligados ao negócio da empresa.","750€","por torneio + IVA ou prémios",0)]
@@ -20,5 +20,5 @@ import os
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page()
     pg.goto('file://'+os.getcwd()+'/out.html');pg.wait_for_timeout(1200)
-    pg.pdf(path='Protocolo_Parceiro_TomarPadel_v2.pdf',format='A4',print_background=True,prefer_css_page_size=True)
+    pg.pdf(path='Protocolo_Parceiro_TomarPadel_v3.pdf',format='A4',print_background=True,prefer_css_page_size=True)
     b.close()
