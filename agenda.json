@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T17:42:33+00:00",
+  "atualizado": "2026-12-12T17:44:01+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -455,6 +455,29 @@
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/snooker/snooker-04.jpg"
       ],
       "legenda": "Há novidades no clube 🎱\n\nA nova mesa de snooker já chegou e está à vossa espera. Antes ou depois do jogo, a desafiar os amigos enquanto esperam pelo campo, ou só para prolongar o convívio, agora há mais uma razão para ficar no TomarPadel.\n\nQuem é que lança o primeiro desafio?\n\n#TomarPadel #Padel #Tomar #Snooker #Clube"
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "post",
+      "titulo": "Transição TiePlayer para a app TomarPadel",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/posts/post-transicao-app.jpg",
+      "nota": "Em standby: publicar só quando o Filipe avisar o lançamento da app."
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "story",
+      "titulo": "Stories transição para a app (3)",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-1.jpg",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-1.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-2.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-3.jpg"
+      ],
+      "nota": "Em standby: publicar só quando o Filipe avisar o lançamento da app."
     }
   ]
 }
