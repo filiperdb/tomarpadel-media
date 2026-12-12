@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T17:44:01+00:00",
+  "atualizado": "2026-12-12T17:54:44+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -459,11 +459,20 @@
     {
       "data": "",
       "hora": "",
+      "tipo": "reel",
+      "titulo": "Reel de lançamento da app",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/TomarPadel-App-Reel-lancamento.mp4",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D (seg 14 ou ter 15), 18:30"
+    },
+    {
+      "data": "",
+      "hora": "",
       "tipo": "post",
-      "titulo": "Transição TiePlayer para a app TomarPadel",
+      "titulo": "Transição TiePlayer para a app (Ouvimos-vos)",
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/posts/post-transicao-app.jpg",
-      "nota": "Em standby: publicar só quando o Filipe avisar o lançamento da app."
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D + 1, 18:30"
     },
     {
       "data": "",
@@ -472,12 +481,61 @@
       "titulo": "Stories transição para a app (3)",
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-1.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D + 1, com o post",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-1.jpg",
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-2.jpg",
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/stories/story-transicao-3.jpg"
-      ],
-      "nota": "Em standby: publicar só quando o Filipe avisar o lançamento da app."
+      ]
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "post",
+      "titulo": "App: Reserva em segundos",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-reservar.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Qua 16 ou Qui 17, 18:30"
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "post",
+      "titulo": "App: Carteira, Gamecard e vouchers",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-carteira.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Qui 17, 18:30"
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "post",
+      "titulo": "App: partilhar resultado com foto",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-foto-resultado.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 20, 11:00"
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "carrossel",
+      "titulo": "App: começa em 3 passos",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-comecar-1.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Ter 22, 18:30",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-comecar-1.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-comecar-2.jpg"
+      ]
+    },
+    {
+      "data": "",
+      "hora": "",
+      "tipo": "post",
+      "titulo": "App: jogos abertos, ranking e amigos",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-jogos-abertos.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 27, 11:00"
     }
   ]
 }
