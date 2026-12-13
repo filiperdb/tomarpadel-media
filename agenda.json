@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T09:46:42+00:00",
+  "atualizado": "2026-12-13T10:20:46+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -489,8 +489,8 @@
       ]
     },
     {
-      "data": "2026-12-16",
-      "hora": "18:30",
+      "data": "2026-12-27",
+      "hora": "11:00",
       "tipo": "post",
       "titulo": "App: Reserva em segundos",
       "estado": "por_agendar",
@@ -529,13 +529,13 @@
       ]
     },
     {
-      "data": "2026-12-27",
-      "hora": "11:00",
+      "data": "",
+      "hora": "",
       "tipo": "post",
       "titulo": "App: jogos abertos, ranking e amigos",
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-jogos-abertos.jpg",
-      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 27, 11:00"
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Passa para janeiro."
     },
     {
       "data": "2026-12-13",
@@ -592,13 +592,31 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem."
     },
     {
-      "data": "2027-01-01",
-      "hora": "11:00",
+      "data": "2026-12-31",
+      "hora": "12:00",
       "tipo": "post",
-      "titulo": "Bem-vindo, 2027",
+      "titulo": "Bom ano",
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez31-2027.jpg",
-      "nota": "Pronto."
+      "nota": "Pronto. Clube fecha às 18:00."
+    },
+    {
+      "data": "2026-12-16",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "App: já está tudo lá (dados, Gamecards e saldos)",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-dados-migrados.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem."
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "18:35",
+      "tipo": "story",
+      "titulo": "Story: já está tudo lá (mesmo email do TiePlayer)",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-dados-migrados-story.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Sai com o reel e repete no dia 16."
     }
   ]
 }
