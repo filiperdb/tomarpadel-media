@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T12:07:33+00:00",
+  "atualizado": "2026-12-13T12:44:16+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -538,13 +538,13 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Passa para janeiro."
     },
     {
-      "data": "2026-12-13",
-      "hora": "12:07",
+      "data": "2026-12-14",
+      "hora": "11:00",
       "tipo": "carrossel",
       "titulo": "Obrigado, Carlsberg",
-      "estado": "publicado",
+      "estado": "agendado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-01.jpg",
-      "nota": "",
+      "nota": "Republicado no dia 14 para não ficar ao lado do snooker.",
       "imagens": [
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-01.jpg",
         "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-02.jpg",
@@ -623,6 +623,15 @@
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/gamecard-vem-contigo-story.jpg",
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Repetir no dia 30."
+    },
+    {
+      "data": "2026-12-13",
+      "hora": "12:44",
+      "tipo": "post",
+      "titulo": "Horário especial (Natal e Ano Novo)",
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/horario-especial-natal.jpg",
+      "legenda": "Horário especial para as festas. 🎄"
     }
   ]
 }
