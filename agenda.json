@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T10:20:46+00:00",
+  "atualizado": "2026-12-13T12:07:33+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -489,8 +489,8 @@
       ]
     },
     {
-      "data": "2026-12-27",
-      "hora": "11:00",
+      "data": "2026-12-22",
+      "hora": "18:30",
       "tipo": "post",
       "titulo": "App: Reserva em segundos",
       "estado": "por_agendar",
@@ -516,7 +516,7 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 20, 11:00"
     },
     {
-      "data": "2026-12-22",
+      "data": "2026-12-18",
       "hora": "18:30",
       "tipo": "carrossel",
       "titulo": "App: começa em 3 passos",
@@ -539,16 +539,22 @@
     },
     {
       "data": "2026-12-13",
-      "hora": "11:00",
-      "tipo": "post",
+      "hora": "12:07",
+      "tipo": "carrossel",
       "titulo": "Obrigado, Carlsberg",
-      "estado": "por_agendar",
-      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez13-carlsberg.jpg",
-      "nota": "Pronto, à espera de aprovação."
+      "estado": "publicado",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-01.jpg",
+      "nota": "",
+      "imagens": [
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-01.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-02.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-03.jpg",
+        "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/carlsberg/carlsberg-04.jpg"
+      ]
     },
     {
-      "data": "2026-12-21",
-      "hora": "18:30",
+      "data": "2026-12-19",
+      "hora": "11:00",
       "tipo": "post",
       "titulo": "Também podes reservar no site",
       "estado": "por_agendar",
@@ -565,7 +571,7 @@
       "nota": "Pronto. Story do horário especial no mesmo dia."
     },
     {
-      "data": "2026-12-28",
+      "data": "2026-12-21",
       "hora": "18:30",
       "tipo": "carrossel",
       "titulo": "Perguntas frequentes sobre a app",
@@ -604,19 +610,19 @@
       "data": "2026-12-16",
       "hora": "18:30",
       "tipo": "post",
-      "titulo": "App: já está tudo lá (dados, Gamecards e saldos)",
+      "titulo": "O teu gamecard vem contigo",
       "estado": "por_agendar",
-      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-dados-migrados.jpg",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/gamecard-vem-contigo.jpg",
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem."
     },
     {
-      "data": "2026-12-14",
+      "data": "2026-12-16",
       "hora": "18:35",
       "tipo": "story",
-      "titulo": "Story: já está tudo lá (mesmo email do TiePlayer)",
+      "titulo": "Story: o teu gamecard vem contigo",
       "estado": "por_agendar",
-      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-dados-migrados-story.jpg",
-      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Sai com o reel e repete no dia 16."
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/gamecard-vem-contigo-story.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Repetir no dia 30."
     }
   ]
 }
