@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T17:54:44+00:00",
+  "atualizado": "2026-12-13T09:46:42+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -457,8 +457,8 @@
       "legenda": "Há novidades no clube 🎱\n\nA nova mesa de snooker já chegou e está à vossa espera. Antes ou depois do jogo, a desafiar os amigos enquanto esperam pelo campo, ou só para prolongar o convívio, agora há mais uma razão para ficar no TomarPadel.\n\nQuem é que lança o primeiro desafio?\n\n#TomarPadel #Padel #Tomar #Snooker #Clube"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-14",
+      "hora": "18:30",
       "tipo": "reel",
       "titulo": "Reel de lançamento da app",
       "estado": "por_agendar",
@@ -466,8 +466,8 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D (seg 14 ou ter 15), 18:30"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-15",
+      "hora": "18:30",
       "tipo": "post",
       "titulo": "Transição TiePlayer para a app (Ouvimos-vos)",
       "estado": "por_agendar",
@@ -475,8 +475,8 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D + 1, 18:30"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-15",
+      "hora": "18:35",
       "tipo": "story",
       "titulo": "Stories transição para a app (3)",
       "estado": "por_agendar",
@@ -489,8 +489,8 @@
       ]
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-16",
+      "hora": "18:30",
       "tipo": "post",
       "titulo": "App: Reserva em segundos",
       "estado": "por_agendar",
@@ -498,8 +498,8 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Qua 16 ou Qui 17, 18:30"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-17",
+      "hora": "18:30",
       "tipo": "post",
       "titulo": "App: Carteira, Gamecard e vouchers",
       "estado": "por_agendar",
@@ -507,8 +507,8 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Qui 17, 18:30"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-20",
+      "hora": "11:00",
       "tipo": "post",
       "titulo": "App: partilhar resultado com foto",
       "estado": "por_agendar",
@@ -516,8 +516,8 @@
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 20, 11:00"
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-22",
+      "hora": "18:30",
       "tipo": "carrossel",
       "titulo": "App: começa em 3 passos",
       "estado": "por_agendar",
@@ -529,13 +529,76 @@
       ]
     },
     {
-      "data": "",
-      "hora": "",
+      "data": "2026-12-27",
+      "hora": "11:00",
       "tipo": "post",
       "titulo": "App: jogos abertos, ranking e amigos",
       "estado": "por_agendar",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/app-jogos-abertos.jpg",
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dom 27, 11:00"
+    },
+    {
+      "data": "2026-12-13",
+      "hora": "11:00",
+      "tipo": "post",
+      "titulo": "Obrigado, Carlsberg",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez13-carlsberg.jpg",
+      "nota": "Pronto, à espera de aprovação."
+    },
+    {
+      "data": "2026-12-21",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Também podes reservar no site",
+      "estado": "por_agendar",
+      "imagem": "",
+      "nota": "Falta o print do tomarpadel.pt/reservar. Lançamento da app: só publicar quando o Filipe der ordem."
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Feliz Natal",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez23-natal.jpg",
+      "nota": "Pronto. Story do horário especial no mesmo dia."
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "18:30",
+      "tipo": "carrossel",
+      "titulo": "Perguntas frequentes sobre a app",
+      "estado": "por_agendar",
+      "imagem": "",
+      "nota": "Faltam as respostas do Filipe. Lançamento da app: só publicar quando o Filipe der ordem."
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Obrigado, 2026",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez29-obrigado-2026.jpg",
+      "nota": "Pronto."
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Amanhã começa 2027",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez30-amanha.jpg",
+      "nota": "Lançamento da app: só publicar quando o Filipe der ordem."
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "11:00",
+      "tipo": "post",
+      "titulo": "Bem-vindo, 2027",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/dez31-2027.jpg",
+      "nota": "Pronto."
     }
   ]
 }
