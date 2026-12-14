@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T12:44:16+00:00",
+  "atualizado": "2026-12-14T21:22:26+00:00",
   "itens": [
     {
       "data": "2026-12-01",
@@ -632,6 +632,24 @@
       "estado": "publicado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/dezembro/horario-especial-natal.jpg",
       "legenda": "Horário especial para as festas. 🎄"
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "18:30",
+      "tipo": "post",
+      "titulo": "Mini Torneio Pai Natal (19 dez)",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/mini-torneios/mini-pai-natal-post.jpg",
+      "nota": "À espera de aprovação."
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "18:35",
+      "tipo": "story",
+      "titulo": "Story Mini Torneio Pai Natal",
+      "estado": "por_agendar",
+      "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/mini-torneios/mini-pai-natal-story.jpg",
+      "nota": "Repetir nos dias 17 e 19."
     }
   ]
 }
