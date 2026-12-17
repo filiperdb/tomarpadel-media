@@ -457,11 +457,11 @@
       "legenda": "Há novidades no clube 🎱\n\nA nova mesa de snooker já chegou e está à vossa espera. Antes ou depois do jogo, a desafiar os amigos enquanto esperam pelo campo, ou só para prolongar o convívio, agora há mais uma razão para ficar no TomarPadel.\n\nQuem é que lança o primeiro desafio?\n\n#TomarPadel #Padel #Tomar #Snooker #Clube"
     },
     {
-      "data": "2026-12-14",
-      "hora": "18:30",
+      "data": "2026-12-17",
+      "hora": "17:00",
       "tipo": "reel",
       "titulo": "Reel de lançamento da app",
-      "estado": "por_agendar",
+      "estado": "agendado",
       "imagem": "https://raw.githubusercontent.com/filiperdb/tomarpadel-media/main/2026-12/app-lancamento/capa-reel-app.jpg",
       "nota": "Lançamento da app: só publicar quando o Filipe der ordem. Data proposta: Dia D (seg 14 ou ter 15), 18:30"
     },
