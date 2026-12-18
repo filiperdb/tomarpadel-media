@@ -84,7 +84,7 @@ for key,t1,t2,fn in SL:
     for story,H,top,F in [(False,1350,120,FP),(True,1920,330,FS)]:
         f=F.get(key,1.2); suf='story' if story else 'post'
         img=None
-        if key=='1-campos':
+        if False and key=='1-campos':
             h=290 if not story else 330
             img=f'<img src="file:///home/claude/tabela/jogadores-misto-crop.png" style="position:relative;z-index:1;height:{h}px;margin-bottom:-{int(24*f)+6}px;margin-right:-10px;filter:drop-shadow(0 10px 18px rgba(0,15,40,.35))">'
         k.render(slide(H,f,top,t1,t2,fn(f),story,img),f'/home/claude/tabela/precos-{key}-{suf}.jpg',1080,H)
