@@ -47,6 +47,11 @@ def treino(f,mt=0):
 <table><tr><th>Por pessoa</th><th>Low-cost e premium</th></tr><tr><td>1 pessoa</td><td>25€</td></tr><tr><td>2 pessoas</td><td>15€</td></tr></table></div>'''
 def horarios(f):
     return f'''<div style="font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:{LB}">Low-cost:</b> {LC}. <b style="color:{LB}">Premium:</b> {PR}.</div>'''
+def qrcard(f):
+    q=lambda img,l: f'<div style="display:flex;flex-direction:column;align-items:center;gap:{8*f}px"><img src="file:///home/claude/tabela/{img}.png" style="width:{120*f}px;height:{120*f}px;image-rendering:pixelated"><div style="font-weight:800;font-size:{14*f}px;letter-spacing:.1em;text-transform:uppercase;color:#1a6fb8">{l}</div></div>'
+    return f'''<div class="card" style="margin-top:{16*f}px;display:flex;align-items:center;justify-content:space-between;gap:{20*f}px;padding:{18*f}px {26*f}px">
+<div><div class="h" style="font-size:{28*f}px">Reserva<br>na app.</div><div class="sub">Descarrega e marca<br>o teu campo em segundos.</div></div>
+<div style="display:flex;gap:{22*f}px">{q('qr-appstore','App Store')}{q('qr-googleplay','Google Play')}</div></div>'''
 NOTA='Todos os preços incluem IVA à taxa legal em vigor.'
 def contactos(f):
     it=['@tomarpadel','912 737 652','tomarpadel.pt','Rua D. João I, Vale Cabrito, Tomar']
@@ -61,7 +66,7 @@ f=1.17; W,H=2400,1350
 tt=f'<div style="display:flex;align-items:baseline;gap:24px"><div style="font-weight:900;font-stretch:112%;font-size:112px;line-height:1;letter-spacing:-.035em">Tabela</div><div class="is" style="font-size:104px;line-height:1;color:{LB}">de preços.</div></div>'
 body=f'''<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;right:80px;top:96px;height:46px">
 <div style="position:absolute;left:80px;top:62px">{tt}</div>
-<div style="position:absolute;left:80px;top:250px;width:730px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos(f)}{minis(f,EXTRA,3)}</div>
+<div style="position:absolute;left:80px;top:250px;width:730px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos(f)}{minis(f,EXTRA,3)}{qrcard(f)}</div>
 <div style="position:absolute;left:870px;top:250px;right:80px">
 <div class="h" style="margin-bottom:{14*f}px">Aulas de padel</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:{16*f}px">{aula(f,'mensal')}{aula(f,'kids')}{aula(f,'avulso')}{treino(f)}</div>
