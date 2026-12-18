@@ -16,12 +16,12 @@ def badge(f,kind):
 def phone(f,h):
     w=h*1170/2532+ 2*10*f
     return f'''<div style="width:{w}px;height:{h+20*f}px;background:#0b0f16;border-radius:{44*f}px;padding:{10*f}px;box-shadow:0 {18*f}px {40*f}px rgba(0,20,50,.35);position:relative">
-<div style="width:100%;height:100%;border-radius:{35*f}px;overflow:hidden;background:url({P}scr-full.png) center {-0*f}px/cover"></div>
+<div style="width:100%;height:100%;border-radius:{35*f}px;overflow:hidden;background:url({P}scr-full.png) center {36*f}px/100% auto no-repeat,#0b2a4c"></div>
 <div style="position:absolute;top:{16*f}px;left:50%;transform:translateX(-50%);width:{62*f}px;height:{18*f}px;border-radius:99px;background:#0b0f16"></div></div>'''
 def appcard(f):
     q=lambda svg,kind: f'<div style="display:flex;flex-direction:column;align-items:center;gap:{12*f}px"><img src="{P}{svg}.svg" style="width:{142*f}px;height:{142*f}px">{badge(f,kind)}</div>'
-    return f'''<div class="card" style="margin-top:{18*f}px;position:relative;display:flex;align-items:flex-end;gap:{24*f}px;padding:{22*f}px {26*f}px {22*f}px {26*f}px">
-<div style="flex:none;margin-top:-{110*f}px">{phone(f,330*f)}</div>
+    return f'''<div class="card" style="margin-top:{18*f}px;position:relative;display:flex;align-items:center;gap:{30*f}px;padding:{22*f}px {26*f}px">
+<div style="flex:none">{phone(f,318*f)}</div>
 <div style="flex:1;display:flex;flex-direction:column;gap:{14*f}px">
 <div><div class="h" style="font-size:{34*f}px">Reserva na app.</div><div class="sub">Descarrega e marca o teu campo em segundos.</div></div>
 <div style="display:flex;gap:{40*f}px">{q('qr-appstore','apple')}{q('qr-googleplay','play')}</div></div></div>'''
@@ -35,7 +35,7 @@ tt=f'<div style="display:flex;align-items:baseline;gap:40px"><div style="font-we
 body=f'''<div style="position:absolute;left:{-BL-20}px;top:{-BL-20}px;width:{W+2*BL+40}px;height:{H+2*BL+40}px;background:radial-gradient(ellipse at 70% 0%,#1d5a96 0%,{N} 45%,{ND} 100%)"></div>
 <img src="{P}logo-branco-horizontal.svg" style="position:absolute;right:100px;top:120px;height:78px">
 <div style="position:absolute;left:100px;top:70px">{tt}</div>
-<div style="position:absolute;left:100px;top:375px;width:1000px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos1(f)}{minis(f,EXTRA,3)}<div style="height:{70*f}px"></div>{appcard(f)}</div>
+<div style="position:absolute;left:100px;top:375px;width:1000px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos1(f)}{minis(f,EXTRA,3)}<div style="height:{4*f}px"></div>{appcard(f)}</div>
 <div style="position:absolute;left:1180px;top:375px;right:100px">
 <div class="h" style="margin-bottom:{14*f}px">Aulas de padel</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:{16*f}px">{aula(f,'mensal')}{aula(f,'kids')}{aula(f,'avulso')}{treino(f)}</div>
