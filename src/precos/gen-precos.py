@@ -27,15 +27,15 @@ td small{{display:block;font-weight:600;font-size:{14*f}px;opacity:.65;margin-to
 .mini{{text-align:center}}.mini .v{{font-weight:900;font-stretch:90%;font-size:{44*f}px;line-height:1;margin-top:{8*f}px}}
 .mini .l{{font-weight:800;font-size:{14*f}px;letter-spacing:.12em;text-transform:uppercase;color:#1a6fb8}}.mini .n{{font-weight:600;font-size:{13*f}px;opacity:.65;margin-top:{6*f}px}}'''
 def campos(f):
-    return f'''<div class="card"><span class="pill">Off-peak</span><div class="sub" style="margin-top:{10*f}px">{LC}</div>
+    return f'''<div class="card"><span class="pill">Low-cost</span><div class="sub" style="margin-top:{10*f}px">{LC}</div>
 <table><tr><th>90 min</th><th>Por campo</th><th>Por pessoa</th></tr>
-<tr><td>Adultos</td><td>26€</td><td>6,50€</td></tr><tr><td>Jovem<small>Menores de 15 anos</small></td><td>15€</td><td>3,75€</td></tr></table></div>
-<div class="card" style="margin-top:{16*f}px"><span class="pill">Peak</span><div class="sub" style="margin-top:{10*f}px">{PR}</div>
+<tr><td>Adultos</td><td>26€</td><td>6,50€</td></tr><tr><td>Jovem<small>Até aos 16 anos</small></td><td>16€</td><td>4€</td></tr></table></div>
+<div class="card" style="margin-top:{16*f}px"><span class="pill">Premium</span><div class="sub" style="margin-top:{10*f}px">{PR}</div>
 <table><tr><th>90 min</th><th>Por campo</th><th>Por pessoa</th></tr><tr><td>Adultos</td><td>30€</td><td>7,50€</td></tr></table></div>'''
 def minis(f,items,cols):
     cells=''.join(f'<div class="card mini" style="padding:{18*f}px {12*f}px"><div class="l">{l}</div><div class="v">{v}</div>{f"<div class=n>{n}</div>" if n else ""}</div>' for l,v,n in items)
     return f'<div style="display:grid;grid-template-columns:repeat({cols},1fr);gap:{14*f}px;margin-top:{16*f}px">{cells}</div>'
-EXTRA=[('Cartão 10 jogos','65€','Sem validade'),('Livre-trânsito','85€','Mensal. Acesso 2x por dia'),('Raquete','1€','Aluguer'),('3 bolas','2€','Aluguer')]
+EXTRA=[('Cartão 10 jogos','65€','Sem validade'),('Raquete','1,50€','Aluguer'),('3 bolas','2€','Aluguer')]
 def aula(f,key,mt=0):
     t,s,rows=AULAS[key]
     r=''.join(f'<tr><td>{a}</td><td>{eur(b)}</td><td>{eur(c)}</td></tr>' for a,b,c in rows)
@@ -44,7 +44,7 @@ def aula(f,key,mt=0):
 def treino(f,mt=0):
     return f'''<div class="card" style="margin-top:{mt*f}px"><div class="h" style="font-size:{28*f}px">Treino específico de pancadas</div>
 <div class="sub">Direita, esquerda, direita/esquerda com vidro, vidro lateral, duplo vidro, volley de direita/esquerda, bandeja, víbora, rulo, saída de vidro, smash, lob, serviço.</div>
-<table><tr><th>Por pessoa</th><th>Low-cost e premium</th></tr><tr><td>1 pessoa</td><td>30€</td></tr><tr><td>2 pessoas</td><td>15€</td></tr></table></div>'''
+<table><tr><th>Por pessoa</th><th>Low-cost e premium</th></tr><tr><td>1 pessoa</td><td>25€</td></tr><tr><td>2 pessoas</td><td>15€</td></tr></table></div>'''
 def horarios(f):
     return f'''<div style="font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:{LB}">Low-cost:</b> {LC}. <b style="color:{LB}">Premium:</b> {PR}.</div>'''
 NOTA='Todos os preços incluem IVA à taxa legal em vigor.'
@@ -61,7 +61,7 @@ f=1.17; W,H=2400,1350
 tt=f'<div style="display:flex;align-items:baseline;gap:24px"><div style="font-weight:900;font-stretch:112%;font-size:112px;line-height:1;letter-spacing:-.035em">Tabela</div><div class="is" style="font-size:104px;line-height:1;color:{LB}">de preços.</div></div>'
 body=f'''<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;right:80px;top:96px;height:46px">
 <div style="position:absolute;left:80px;top:62px">{tt}</div>
-<div style="position:absolute;left:80px;top:250px;width:730px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos(f)}{minis(f,EXTRA,2)}</div>
+<div style="position:absolute;left:80px;top:250px;width:730px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos(f)}{minis(f,EXTRA,3)}</div>
 <div style="position:absolute;left:870px;top:250px;right:80px">
 <div class="h" style="margin-bottom:{14*f}px">Aulas de padel</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:{16*f}px">{aula(f,'mensal')}{aula(f,'kids')}{aula(f,'avulso')}{treino(f)}</div>
@@ -70,12 +70,12 @@ body=f'''<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;righ
 if len(sys.argv)<2: k.render(doc(W,H,f,body),'/home/claude/tabela/tabela-precos-quadro.jpg',W,H)
 
 # ---------- posts 1080x1350 (carrossel) e stories
-def slide(H,f,top,t1,t2,content,story=False):
+def slide(H,f,top,t1,t2,content,story=False,img=None):
     lt=250 if story else 64
     note=f'<div style="margin-top:{14*f}px;font-weight:600;font-size:{13*f}px;opacity:.6">{NOTA}</div>'
     return doc(1080,H,f,f'''<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:{lt}px;height:30px">
-<div id="col" style="position:absolute;left:64px;right:64px;top:{top}px">{title(f,t1,t2,80)}<div style="margin-top:{24*f}px">{content}</div>{note}</div>''')
-SL=[('1-campos','Aluguer','de campos.',lambda f:campos(f)+minis(f,EXTRA,2)),
+<div id="col" style="position:absolute;left:64px;right:64px;top:{top}px"><div style="display:flex;justify-content:space-between;align-items:flex-end"><div>{title(f,t1,t2,80)}</div>{img or ''}</div><div style="position:relative;z-index:0;margin-top:{24*f}px">{content}</div>{note}</div>''')
+SL=[('1-campos','Aluguer','de campos.',lambda f:campos(f)+minis(f,EXTRA,3)),
     ('2-mensalidades','Mensalidades','de aulas.',lambda f:aula(f,'mensal')+aula(f,'kids',16)+f'<div style="margin-top:{14*f}px">{horarios(f)}</div>'),
     ('3-avulso','Aulas avulso','e treino.',lambda f:aula(f,'avulso')+treino(f,16)+f'<div style="margin-top:{14*f}px">{horarios(f)}</div>')]
 FP=dict(zip([x[0] for x in SL],map(float,sys.argv[1].split(',')))) if len(sys.argv)>1 else {}
@@ -83,4 +83,8 @@ FS=dict(zip([x[0] for x in SL],map(float,sys.argv[2].split(',')))) if len(sys.ar
 for key,t1,t2,fn in SL:
     for story,H,top,F in [(False,1350,120,FP),(True,1920,330,FS)]:
         f=F.get(key,1.2); suf='story' if story else 'post'
-        k.render(slide(H,f,top,t1,t2,fn(f),story),f'/home/claude/tabela/precos-{key}-{suf}.jpg',1080,H)
+        img=None
+        if key=='1-campos':
+            h=290 if not story else 330
+            img=f'<img src="file:///home/claude/tabela/jogadores-misto-crop.png" style="position:relative;z-index:1;height:{h}px;margin-bottom:-{int(24*f)+6}px;margin-right:-10px;filter:drop-shadow(0 10px 18px rgba(0,15,40,.35))">'
+        k.render(slide(H,f,top,t1,t2,fn(f),story,img),f'/home/claude/tabela/precos-{key}-{suf}.jpg',1080,H)
