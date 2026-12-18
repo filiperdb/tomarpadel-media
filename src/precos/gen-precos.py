@@ -11,22 +11,21 @@ AULAS={
 def eur(v): return (f'{v:.2f}'.replace('.',',').replace(',00','') if isinstance(v,float) else str(v))+'€'
 def bg(W,H):
     return f'''<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,#1d5a96 0%,{N} 45%,{ND} 100%)"></div>
-<svg style="position:absolute;inset:0" width="{W}" height="{H}"><g stroke="rgba(255,255,255,.05)" stroke-width="{max(2,W//540)}" fill="none">
-<line x1="{-W*.1}" y1="{H*.78}" x2="{W*1.1}" y2="{H*.52}"/><line x1="{W*.62}" y1="{-H*.1}" x2="{W*.9}" y2="{H*1.1}"/></g></svg>'''
+'''
 def css(f):
-    return f'''.card{{background:rgba(255,255,255,.07);border:{max(1,round(1.5*f))}px solid rgba(255,255,255,.14);border-radius:{22*f}px;padding:{22*f}px {26*f}px}}
+    return f'''.card{{background:#fff;color:{N};box-shadow:0 {6*f}px {24*f}px rgba(0,20,50,.25);border-radius:{22*f}px;padding:{22*f}px {26*f}px}}
 .kick{{font-weight:800;font-size:{17*f}px;letter-spacing:.14em;text-transform:uppercase;color:{LB}}}
 .h{{font-weight:900;font-stretch:112%;font-size:{34*f}px;line-height:1;letter-spacing:-.02em}}
-.sub{{font-weight:600;font-size:{17*f}px;opacity:.72;margin-top:{6*f}px;line-height:1.3}}
+.sub{{font-weight:600;font-size:{17*f}px;opacity:.75;margin-top:{6*f}px;line-height:1.3}}
 table{{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:{14*f}px}}
-th{{font-weight:800;font-size:{14*f}px;letter-spacing:.12em;text-transform:uppercase;color:{LB};text-align:right;padding:0 0 {8*f}px {10*f}px;white-space:nowrap}}
+th{{font-weight:800;font-size:{14*f}px;letter-spacing:.12em;text-transform:uppercase;color:#1a6fb8;text-align:right;padding:0 0 {8*f}px {10*f}px;white-space:nowrap}}
 th:first-child{{text-align:left;padding-left:0;width:40%}}
-td{{border-top:{max(1,round(1.5*f))}px solid rgba(255,255,255,.12);padding:{10*f}px 0 {10*f}px {10*f}px;text-align:right;font-weight:900;font-stretch:90%;font-size:{30*f}px;line-height:1;white-space:nowrap}}
+td{{border-top:{max(1,round(1.5*f))}px solid rgba(21,64,110,.13);padding:{10*f}px 0 {10*f}px {10*f}px;text-align:right;font-weight:900;font-stretch:90%;font-size:{30*f}px;line-height:1;white-space:nowrap}}
 td:first-child{{text-align:left;padding-left:0;font-weight:700;font-stretch:100%;font-size:{21*f}px}}
 td small{{display:block;font-weight:600;font-size:{14*f}px;opacity:.65;margin-top:{3*f}px}}
-.pill{{display:inline-block;background:{LB};color:{ND};font-weight:900;font-size:{14*f}px;letter-spacing:.1em;text-transform:uppercase;padding:{5*f}px {12*f}px;border-radius:999px}}
+.pill{{display:inline-block;background:{N};color:#fff;font-weight:900;font-size:{14*f}px;letter-spacing:.1em;text-transform:uppercase;padding:{5*f}px {12*f}px;border-radius:999px}}
 .mini{{text-align:center}}.mini .v{{font-weight:900;font-stretch:90%;font-size:{44*f}px;line-height:1;margin-top:{8*f}px}}
-.mini .l{{font-weight:800;font-size:{14*f}px;letter-spacing:.12em;text-transform:uppercase;color:{LB}}}.mini .n{{font-weight:600;font-size:{13*f}px;opacity:.65;margin-top:{6*f}px}}'''
+.mini .l{{font-weight:800;font-size:{14*f}px;letter-spacing:.12em;text-transform:uppercase;color:#1a6fb8}}.mini .n{{font-weight:600;font-size:{13*f}px;opacity:.65;margin-top:{6*f}px}}'''
 def campos(f):
     return f'''<div class="card"><span class="pill">Off-peak</span><div class="sub" style="margin-top:{10*f}px">{LC}</div>
 <table><tr><th>90 min</th><th>Por campo</th><th>Por pessoa</th></tr>
