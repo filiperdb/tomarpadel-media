@@ -315,3 +315,6 @@ def render(html, out, w=1080, h=1350, check=None):
         print(f'AVISO: o conteúdo vai até y={int(val)} e passa a zona segura (1700).')
     print('ok', out)
     return val
+
+# Fundo claro oficial (posts/stories claros): usar SEMPRE este tom
+CLARO = "#eef3f7"
