@@ -28,6 +28,11 @@ TXT={
  'c_tabela':'<div style="font-weight:800;font-size:46px;text-align:center">Classificação <span class="is" style="color:#5fd0f5;font-size:52px">ao vivo</span></div>',
  'c_div':'<div style="font-weight:800;font-size:46px;text-align:center">Masculino, Feminino <span class="is" style="color:#5fd0f5;font-size:52px">e Misto</span></div>',
  'c_reg':'<div style="font-weight:800;font-size:46px;text-align:center">Regista <span class="is" style="color:#5fd0f5;font-size:52px">o resultado</span></div>',
+ 'c_conta':'<div style="font-weight:800;font-size:46px;text-align:center">Marca <span class="is" style="color:#5fd0f5;font-size:52px">contar para o ranking</span></div>',
+ 'c_foto':'<div style="font-weight:800;font-size:46px;text-align:center">Partilha <span class="is" style="color:#5fd0f5;font-size:52px">com foto</span></div>',
+ 'c_sobe':'<div style="font-weight:800;font-size:46px;text-align:center">E sobe <span class="is" style="color:#5fd0f5;font-size:52px">no ranking</span></div>',
+ 'c_foto2':'<div style="font-weight:800;font-size:46px;text-align:center">O teu jogo <span class="is" style="color:#5fd0f5;font-size:52px">em foto</span></div>',
+ 'c_final':'<div style="font-weight:800;font-size:46px;text-align:center">Top 4: convite para a <span class="is" style="color:#5fd0f5;font-size:52px">Final Four</span></div>',
  'c_pts':'<div style="font-weight:800;font-size:46px;text-align:center">E os pontos <span class="is" style="color:#5fd0f5;font-size:52px">sobem</span></div>',
  'c_evo':'<div style="font-weight:800;font-size:46px;text-align:center">Acompanha <span class="is" style="color:#5fd0f5;font-size:52px">a tua evolução</span></div>',
  'end':f'''<div style="text-align:center"><img src="{k.LOGOS}branco_horizontal.png" style="height:44px;margin-bottom:70px">
@@ -41,14 +46,15 @@ END='<script>document.fonts.ready.then(()=>document.body.dataset.ok=1)</script>'
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1920})
     for n,h in TXT.items():
+        if n.startswith('c_'): h=f'<div style="background:rgba(13,44,79,.88);border-radius:999px;padding:16px 34px">{h}</div>'
         html=f'<!doctype html><meta charset=utf-8><style>{base} body{{background:transparent!important}} #w{{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center}}</style><body><div id="w"><div id="b" style="padding:40px">{h}</div></div>{END}</body>'
         open('a/_t.html','w').write(html); pg.goto('file://'+os.path.abspath('a/_t.html')); pg.wait_for_selector('body[data-ok]'); pg.wait_for_timeout(150)
         pg.locator('#b').screenshot(path=f'a/{n}.png',omit_background=True)
     b.close()
 # fotos 9:16
-P='/home/claude/tomarpadel-media/2026-12/torneio-natal/fotos-dia1/'
-for n,cx in [('02',.42),('03',.58),('05',.5),('08',.47)]:
-    im=Image.open(P+f'dia1-{n}.jpg').convert('RGB'); w,h=im.size; cw=int(h*9/16)
+import glob
+for n,cx in [('5ea939b7',.5),('8744c24f',.5),('320fb921',.45),('bd8f39e2',.55),('0692da41',.5),('1468f2ad',.5)]:
+    im=Image.open(glob.glob('/mnt/user-data/uploads/'+n+'-*')[0]).convert('RGB'); w,h=im.size; cw=int(h*9/16)
     x0=int(min(max(cx*w-cw/2,0),w-cw)); im=im.crop((x0,0,x0+cw,h)).resize((1188,2112),Image.LANCZOS)  # 10% maior para Ken Burns
     im.save(f'a/foto{n}.jpg',quality=94)
 # moldura do telemóvel (supersample 3x)
