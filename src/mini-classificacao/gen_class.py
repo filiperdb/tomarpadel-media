@@ -27,7 +27,7 @@ def page(H,f,top,cols,logo_top):
     rest=list(range(3,len(rows)))
     if cols==2:
         h=(len(rest)+1)//2
-        lst=f'<div style="display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat({h},auto);gap:{10*f}px {14*f}px;margin-top:{26*f}px">'+''.join(row(i,f) for i in rest)+'</div>'
+        lst=f'<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-flow:column;grid-template-rows:repeat({h},auto);gap:{10*f}px {14*f}px;margin-top:{26*f}px">'+''.join(row(i,f) for i in rest)+'</div>'
     else:
         lst=f'<div style="display:flex;flex-direction:column;gap:{10*f}px;margin-top:{26*f}px">'+''.join(row(i,f) for i in rest)+'</div>'
     foot=f'<div style="margin-top:{22*f}px;font-weight:700;font-size:{19*f}px;opacity:.8">{D["rodape"]}</div>'
@@ -36,5 +36,5 @@ def page(H,f,top,cols,logo_top):
 <img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:{logo_top}px;height:30px">
 <div style="position:absolute;left:64px;right:64px;top:{top}px">{head(f)}{podium}{lst}{foot}</div>{END}'''
 out=sys.argv[2] if len(sys.argv)>2 else 'classificacao'
-k.render(page(1350,1.36,110,2,56),f'/home/claude/class/{out}-post.jpg',1080,1350)
+k.render(page(1350,1.2,120,2,56),f'/home/claude/class/{out}-post.jpg',1080,1350)
 k.render(page(1920,1.25,330,1,250),f'/home/claude/class/{out}-story.jpg',1080,1920)

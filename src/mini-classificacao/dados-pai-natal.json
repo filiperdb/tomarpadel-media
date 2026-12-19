@@ -1,0 +1,71 @@
+{
+ "titulo": "Mini Torneio",
+ "sub": "Pai Natal.",
+ "data": "Sábado, 19 de dezembro",
+ "pontos": "pts",
+ "rows": [
+  [
+   "Bruno Cadilhe",
+   40
+  ],
+  [
+   "Pedro Negrete",
+   35
+  ],
+  [
+   "Guilherme Veríssimo",
+   34
+  ],
+  [
+   "Hugo Freire",
+   33
+  ],
+  [
+   "João Joaquim",
+   29
+  ],
+  [
+   "Baudoin",
+   28
+  ],
+  [
+   "Andreia Borracho",
+   27
+  ],
+  [
+   "Patrícia Henriques",
+   25
+  ],
+  [
+   "Cátia Marques",
+   22
+  ],
+  [
+   "Inês Pereira",
+   22
+  ],
+  [
+   "Teodora Coutinho",
+   19
+  ],
+  [
+   "Vera Pimenta",
+   16
+  ]
+ ],
+ "premios": [
+  90,
+  55,
+  40,
+  25,
+  25,
+  25,
+  15,
+  25,
+  15,
+  25,
+  15,
+  15
+ ],
+ "rodape": "370€ em prémios dos nossos patrocinadores. Obrigado a todos!"
+}
