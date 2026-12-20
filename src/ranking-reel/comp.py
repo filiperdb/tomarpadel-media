@@ -1,5 +1,5 @@
 import cv2,numpy as np,subprocess as sp,sys
-W,H,FPS=1080,1920,30; B=60/129.2; NB=75
+W,H,FPS=1080,1920,30; B=60/125.0; NB=75
 DUR=NB*B; NF=int(round(DUR*FPS))
 RK='/home/claude/tomarpadel-media/2026-12/app-video/ranking/'
 def rgba(p):
