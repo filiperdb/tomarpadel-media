@@ -1,4 +1,4 @@
-import os
+import os, sys
 from playwright.sync_api import sync_playwright
 R = os.path.abspath(os.path.dirname(__file__)) + '/'
 ROOT = os.path.abspath(R + '../../') + '/'
@@ -19,15 +19,15 @@ body{{font-family:Archivo;color:#fff;position:relative;-webkit-print-color-adjus
 .player{{position:absolute;right:40px;bottom:34px;height:620px}}
 .card{{background:#fff;color:{N};border-radius:18px}}
 .l{{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:{BL}}}
-.v{{font-weight:900;font-stretch:90%;font-size:34px;line-height:1;margin-top:6px}}
+.v{{white-space:nowrap;font-weight:900;font-stretch:90%;font-size:34px;line-height:1;margin-top:6px}}
 .n{{font-weight:600;font-size:13px;opacity:.65;margin-top:5px}}
 .logo{{position:absolute;left:64px;top:56px;height:34px}}
 .foot{{position:absolute;left:64px;bottom:44px;font-family:IS;font-size:24px;opacity:.9}}
 """
 
-def card(cols):
-    return ('<div class="card" style="display:flex;padding:22px 0;width:610px">' +
-            ''.join(f'<div style="flex:1;padding:0 26px;{"border-left:1.5px solid rgba(21,64,110,.13)" if i else ""}">'
+def card(cols, w=610):
+    return (f'<div class="card" style="display:flex;padding:22px 0;width:{w}px">' +
+            ''.join(f'<div style="flex:1;padding:0 22px;{"border-left:1.5px solid rgba(21,64,110,.13)" if i else ""}">'
                     f'<div class="l">{l}</div><div class="v">{v}</div><div class="n">{n}</div></div>' for i,(l,v,n) in enumerate(cols)) + '</div>')
 
 def html_cartaz():
@@ -49,15 +49,18 @@ def html_cartaz():
 <div class="foot">A tua evolução. O nosso compromisso.</div>
 </body></html>"""
 
-def html_voucher(nome):
+def html_voucher(nome, prof, tel):
     return f"""<html><head><style>{BASE}</style></head><body>
-<img class="player" src="{R}jogador.png">
+<img src="{R}jogadora.png" style="position:absolute;right:26px;bottom:40px;height:540px">
 <img class="logo" src="{A}logos/branco_horizontal.png">
 <div style="position:absolute;left:64px;top:132px;width:640px">
   <div class="h" style="font-size:96px">Voucher<br>oferta.</div>
   <div class="is" style="font-size:52px;line-height:1.05;margin-top:6px">Para {nome}.</div>
   <div style="font-size:18px;line-height:1.45;margin-top:22px;width:520px;opacity:.9">Aperfeiçoa as tuas pancadas, ganha consistência e eleva o teu jogo ao próximo nível.</div>
-  <div style="margin-top:34px">{card([('Treino','Pancadas','Individual'),('Duração','1h30','Uma sessão'),('Válido','3 meses','A partir da emissão')])}</div>
+  <div style="margin-top:28px">{card([('Treino','Pancadas','Individual'),('Duração','1h30','Uma sessão'),('Válido','3 meses','A partir da emissão')], 566)}</div>
+  <div style="display:flex;gap:34px;margin-top:22px;font-size:16px;line-height:1.35">
+    <div><div style="opacity:.7">Professor</div><div style="font-weight:800;font-size:20px">{prof}</div></div>
+    <div><div style="opacity:.7">Para agendar</div><div style="font-weight:800;font-size:20px;color:#5fd0f5">{tel}</div></div></div>
 </div>
 <div class="foot">A tua evolução. O nosso compromisso.</div>
 </body></html>"""
@@ -73,5 +76,5 @@ def render(html, name):
     from PIL import Image
     Image.open(OUT + name + '.png').convert('RGB').save(OUT + name + '.jpg', quality=93); os.remove(OUT + name + '.png')
 
-render(html_cartaz(), 'TomarPadel-Treino-Pancadas-A4')
-render(html_voucher('André Castro'), 'TomarPadel-Voucher-Treino-Pancadas-Andre-Castro-A4')
+if 'cartaz' in sys.argv: render(html_cartaz(), 'TomarPadel-Treino-Pancadas-A4')
+render(html_voucher('Inês Rodrigues','Ricardo Santos','918 999 240'), 'TomarPadel-Voucher-Treino-Pancadas-Ines-Rodrigues-A4')
