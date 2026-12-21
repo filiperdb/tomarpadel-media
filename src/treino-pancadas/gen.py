@@ -51,7 +51,7 @@ def html_cartaz():
 
 def html_voucher(nome, prof, tel):
     return f"""<html><head><meta charset="utf-8"><style>{BASE}</style></head><body>
-<img src="{R}jogadora-duo.png" style="position:absolute;right:26px;bottom:40px;height:540px">
+<img src="{R}jogadora-fx.png" style="position:absolute;right:4px;bottom:22px;height:590px">
 <img class="logo" src="{A}logos/branco_horizontal.png">
 <div style="position:absolute;left:64px;top:132px;width:640px">
   <div class="h" style="font-size:96px">Voucher<br>oferta.</div>
