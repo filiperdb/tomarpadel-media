@@ -36,7 +36,7 @@ def html_cartaz():
              ('Progresso real','Treinos personalizados para alcançares os teus objetivos mais rapidamente.')]
     li = ''.join(f'<div style="display:flex;gap:12px;margin-top:14px"><div style="width:8px;height:8px;border-radius:50%;background:{LB};margin-top:7px;flex:none"></div>'
                  f'<div style="font-size:16px;line-height:1.4"><b>{t}.</b> <span style="opacity:.8">{d}</span></div></div>' for t,d in items)
-    return f"""<html><head><style>{BASE}</style></head><body>
+    return f"""<html><head><meta charset="utf-8"><style>{BASE}</style></head><body>
 <img class="player" src="{R}jogador.png">
 <img class="logo" src="{A}logos/branco_horizontal.png">
 <div style="position:absolute;left:64px;top:118px;width:640px">
@@ -50,10 +50,7 @@ def html_cartaz():
 </body></html>"""
 
 def html_voucher(nome, prof, tel):
-    return f"""<html><head><style>{BASE}</style></head><body>
-<div style="position:absolute;left:560px;top:120px;width:563px;height:674px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 60px,#000 75%,transparent 98%)">
-<svg width="563" height="674" viewBox="0 0 1080 1293" preserveAspectRatio="none" style="position:absolute;inset:0;mix-blend-mode:screen;opacity:.42"><defs><filter id="g"><feGaussianBlur stdDeviation="3"/></filter></defs>
-<g stroke="#bfefff" stroke-width="3" filter="url(#g)"><line x1="60" y1="40" x2="1537" y2="300"/><line x1="60" y1="40" x2="1470" y2="553"/><line x1="60" y1="40" x2="1359" y2="790"/><line x1="60" y1="40" x2="1209" y2="1004"/><line x1="60" y1="40" x2="1024" y2="1189"/><line x1="60" y1="40" x2="810" y2="1339"/><line x1="60" y1="40" x2="573" y2="1450"/><line x1="60" y1="40" x2="320" y2="1517"/><line x1="1020" y1="40" x2="760" y2="1517"/><line x1="1020" y1="40" x2="507" y2="1450"/><line x1="1020" y1="40" x2="270" y2="1339"/><line x1="1020" y1="40" x2="56" y2="1189"/><line x1="1020" y1="40" x2="-129" y2="1004"/><line x1="1020" y1="40" x2="-279" y2="790"/><line x1="1020" y1="40" x2="-390" y2="553"/><line x1="1020" y1="40" x2="-457" y2="300"/></g><g stroke="#ffffff" stroke-width="1.4"><line x1="60" y1="40" x2="1537" y2="300"/><line x1="60" y1="40" x2="1470" y2="553"/><line x1="60" y1="40" x2="1359" y2="790"/><line x1="60" y1="40" x2="1209" y2="1004"/><line x1="60" y1="40" x2="1024" y2="1189"/><line x1="60" y1="40" x2="810" y2="1339"/><line x1="60" y1="40" x2="573" y2="1450"/><line x1="60" y1="40" x2="320" y2="1517"/><line x1="1020" y1="40" x2="760" y2="1517"/><line x1="1020" y1="40" x2="507" y2="1450"/><line x1="1020" y1="40" x2="270" y2="1339"/><line x1="1020" y1="40" x2="56" y2="1189"/><line x1="1020" y1="40" x2="-129" y2="1004"/><line x1="1020" y1="40" x2="-279" y2="790"/><line x1="1020" y1="40" x2="-390" y2="553"/><line x1="1020" y1="40" x2="-457" y2="300"/></g></svg></div>
+    return f"""<html><head><meta charset="utf-8"><style>{BASE}</style></head><body>
 <img src="{R}jogadora-duo.png" style="position:absolute;right:26px;bottom:40px;height:540px">
 <img class="logo" src="{A}logos/branco_horizontal.png">
 <div style="position:absolute;left:64px;top:132px;width:640px">
@@ -69,7 +66,7 @@ def html_voucher(nome, prof, tel):
 </body></html>"""
 
 def render(html, name):
-    p = R + name + '.html'; open(p, 'w').write(html)
+    p = R + name + '.html'; open(p, "w", encoding="utf-8").write(html)
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width':1123,'height':794}, device_scale_factor=3.125)
         pg.goto('file://' + p); pg.wait_for_timeout(500)
