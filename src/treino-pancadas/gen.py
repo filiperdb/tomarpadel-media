@@ -80,4 +80,4 @@ def render(html, name):
 
 if 'cartaz' in sys.argv: render(html_cartaz(), 'TomarPadel-Treino-Pancadas-A4')
 if 'ines' in sys.argv: render(html_voucher('Inês Rodrigues','Ricardo Santos','918 999 240'), 'TomarPadel-Voucher-Treino-Pancadas-Ines-Rodrigues-A4')
-if 'andre' in sys.argv: render(html_voucher('André Silva', cols=[('Aula','Avulso','Uma aula'),('Duração','60 min','Por aula'),('Válido','3 meses','A partir da emissão')], img='jogador-fx.png'), 'TomarPadel-Voucher-Aula-Avulso-Andre-Silva-A4')
+if 'andre' in sys.argv: render(html_voucher('André Silva', cols=[('Aula','Avulso','Uma aula'),('Duração','60 min','Por aula'),('Válido','6 meses','A partir da emissão')], img='jogador-fx.png'), 'TomarPadel-Voucher-Aula-Avulso-Andre-Silva-A4')
