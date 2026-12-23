@@ -49,7 +49,7 @@ def html_cartaz():
 <div class="foot">A tua evolução. O nosso compromisso.</div>
 </body></html>"""
 
-def html_voucher(nome, prof=None, tel=None, cols=None, img="jogadora-fx.png"):
+def html_voucher(nome, prof=None, tel=None, cols=None, img="jogadora-fx.png", frase="Aperfeiçoa as tuas pancadas, ganha consistência e eleva o teu jogo ao próximo nível."):
     cols = cols or [("Treino","Pancadas","Individual"),("Duração","1h30","Uma sessão"),("Válido","3 meses","A partir da emissão")]
     extra = f"""<div style="display:flex;gap:34px;margin-top:22px;font-size:16px;line-height:1.35">
     <div><div style="opacity:.7">Professor</div><div style="font-weight:800;font-size:20px">{prof}</div></div>
@@ -60,7 +60,7 @@ def html_voucher(nome, prof=None, tel=None, cols=None, img="jogadora-fx.png"):
 <div style="position:absolute;left:64px;top:132px;width:640px">
   <div class="h" style="font-size:96px">Voucher<br>oferta.</div>
   <div class="is" style="font-size:52px;line-height:1.05;margin-top:6px">Para {nome}.</div>
-  <div style="font-size:18px;line-height:1.45;margin-top:22px;width:520px;opacity:.9">Aperfeiçoa as tuas pancadas, ganha consistência e eleva o teu jogo ao próximo nível.</div>
+  <div style="font-size:18px;line-height:1.45;margin-top:22px;width:520px;opacity:.9">{frase}</div>
   <div style="margin-top:28px">{card(cols, 566)}</div>
   {extra}
 </div>
@@ -80,4 +80,4 @@ def render(html, name):
 
 if 'cartaz' in sys.argv: render(html_cartaz(), 'TomarPadel-Treino-Pancadas-A4')
 if 'ines' in sys.argv: render(html_voucher('Inês Rodrigues','Ricardo Santos','918 999 240'), 'TomarPadel-Voucher-Treino-Pancadas-Ines-Rodrigues-A4')
-if 'andre' in sys.argv: render(html_voucher('André Silva', cols=[('Aula','Avulso','Uma aula'),('Duração','60 min','Por aula'),('Válido','6 meses','A partir da emissão')], img='jogador-fx.png'), 'TomarPadel-Voucher-Aula-Avulso-Andre-Silva-A4')
+if 'andre' in sys.argv: render(html_voucher('André Silva', cols=[('Aula','Avulso','Uma aula'),('Duração','60 min','Por aula'),('Válido','6 meses','A partir da emissão')], img='jogador-fx.png', frase='Uma aula com um professor do clube para evoluíres no teu jogo, seja qual for o teu nível.'), 'TomarPadel-Voucher-Aula-Avulso-Andre-Silva-A4')
