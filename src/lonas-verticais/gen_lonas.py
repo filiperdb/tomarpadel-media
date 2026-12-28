@@ -35,12 +35,12 @@ jog=jogbody('jogador-fx-sem-rasto.png',4)
 jognat=jogbody('jogador.png',6)
 app2=f'''{BG}
 <img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:150px;width:560px">
-<div style="position:absolute;left:0;right:0;top:620px;text-align:center">
+<div style="position:absolute;left:0;right:0;top:585px;text-align:center">
  <div style="font-weight:900;font-stretch:112%;font-size:250px;line-height:.9;letter-spacing:-.04em">Reserva<br>na app.</div>
  <div class="is" style="font-size:120px;line-height:1.1;color:{LB};margin-top:20px">O teu campo em segundos.</div></div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:980px;background:#fff;color:{N};border-radius:90px 90px 0 0"></div>
 <div style="position:absolute;left:0;right:0;bottom:-30px;height:60px;background:#fff"></div>
-<div style="position:absolute;left:50%;top:1300px;transform:translateX(-50%) rotate(-5deg)">{phone(780,'file:///home/claude/tomarpadel-media/2026-12/app-video/tomarpadel-app-01-inicio.png')}</div>
+<div style="position:absolute;left:50%;top:1345px;transform:translateX(-50%) rotate(-5deg)">{phone(780,'file:///home/claude/tomarpadel-media/2026-12/app-video/tomarpadel-app-01-inicio.png')}</div>
 <div style="position:absolute;left:110px;right:110px;bottom:150px;color:{N}">
  <div style="text-align:center;font-weight:900;font-stretch:112%;font-size:110px;letter-spacing:-.03em">Descarrega já.</div>
  <div style="display:flex;justify-content:space-around;margin-top:50px">{q("qr-appstore","apple")}{q("qr-googleplay","play")}</div></div>
