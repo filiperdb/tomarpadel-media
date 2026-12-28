@@ -26,11 +26,14 @@ app=f'''{BG}
  {step(1,'Descarrega a app TomarPadel')}{step(2,'Entra com o teu email')}{step(3,'Reserva o teu campo')}
  <div style="display:flex;justify-content:space-around;margin-top:40px">{q('qr-appstore','apple')}{q('qr-googleplay','play')}</div></div>
 '''
-jog=f'''{BG}
-<img src="{TP}jogador-fx-sem-rasto.png" style="position:absolute;left:50%;transform:translateX(-50%);top:820px;height:2420px;filter:blur(4px)">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,44,79,0) 55%,rgba(13,44,79,.55) 100%)"></div>
-<img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:1720px;width:1200px;filter:drop-shadow(0 20px 50px rgba(0,10,30,.55))">
-'''
+CLUBE='#0b305f'
+def jogbody(img,blur):
+    return f'''<div style="position:absolute;left:{-BL-10}px;top:{-BL-10}px;width:{W+2*BL+20}px;height:{H+2*BL+20}px;background:{CLUBE}"></div>
+<img src="{TP}{img}" style="position:absolute;left:50%;transform:translateX(-50%);top:820px;height:2420px;filter:blur({blur}px)">
+<img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:1720px;width:1200px;filter:drop-shadow(0 20px 50px rgba(0,10,30,.55))">'''
+jog=jogbody('jogador-fx-sem-rasto.png',4)
+jognat=jogbody('jogador.png',6)
+
 def render(body,name):
     html=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(W,H,ND,'#fff')}
 html{{background:{ND}}} html,body{{width:{W+2*BL}px!important;height:{H+2*BL}px!important;overflow:hidden}}
@@ -44,5 +47,5 @@ html{{background:{ND}}} html,body{{width:{W+2*BL}px!important;height:{H+2*BL}px!
         pg.pdf(path=name+'-raw.pdf',width=f'{(W+2*BL)/10}mm',height=f'{(H+2*BL)/10}mm',print_background=True,scale=sc,margin={'top':'0','bottom':'0','left':'0','right':'0'},page_ranges='1')
         b.close()
 for a in sys.argv[1:]:
-    render({'app':app,'jog':jog}[a], 'lona-'+a)
+    render({'app':app,'jog':jog,'jognat':jognat}[a], 'lona-'+a)
 print('ok')
