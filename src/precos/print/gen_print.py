@@ -40,7 +40,8 @@ body=f'''<div style="position:absolute;left:{-BL-20}px;top:{-BL-20}px;width:{W+2
 <div class="h" style="margin-bottom:{14*f}px">Aulas de padel</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:{16*f}px">{aula(f,'mensal')}{aula(f,'kids')}{aula(f,'avulso')}{treino(f)}</div>
 <div style="margin-top:{16*f}px">{horarios(f)}</div>
-<div style="margin-top:{6*f}px;font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:#5fd0f5">Cancelamento de reservas de campo:</b> grátis até 24h antes, 50% entre 24h e 12h, valor total com menos de 12h.</div></div>
+<div style="margin-top:{4*f}px;font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:#5fd0f5">Mensalidades:</b> {MENSAL_NOTA}</div>
+<div style="margin-top:{4*f}px;font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:#5fd0f5">Cancelamento de reservas de campo:</b> grátis até 24h antes, 50% entre 24h e 12h, valor total com menos de 12h.</div></div>
 <div style="position:absolute;left:1180px;right:100px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end">{contactos(f*1.15)}<div style="font-weight:600;font-size:{16*f}px;opacity:.6">{NOTA}</div></div>'''
 css_=k.css_base(W,H,ND,'#fff')+css(f)
 html=f'''<!doctype html><meta charset=utf-8><style>{css_}

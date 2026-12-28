@@ -53,6 +53,7 @@ def qrcard(f):
 <div><div class="h" style="font-size:{28*f}px">Reserva<br>na app.</div><div class="sub">Descarrega e marca<br>o teu campo em segundos.</div></div>
 <div style="display:flex;gap:{22*f}px">{q('qr-appstore','App Store')}{q('qr-googleplay','Google Play')}</div></div>'''
 NOTA='Todos os preços incluem IVA à taxa legal em vigor.'
+MENSAL_NOTA='têm por base um mês de 4 semanas. Nos meses com 5 semanas, o valor é ajustado.'
 def contactos(f):
     it=['@tomarpadel','912 737 652','tomarpadel.pt','Rua D. João I, Vale Cabrito, Tomar']
     return '<div style="display:flex;gap:%dpx;font-weight:800;font-size:%dpx;letter-spacing:.06em;text-transform:uppercase;opacity:.85">%s</div>'%(28*f,15*f,''.join(f'<span>{x}</span>' for x in it))
@@ -81,7 +82,7 @@ def slide(H,f,top,t1,t2,content,story=False,img=None):
     return doc(1080,H,f,f'''<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:{lt}px;height:30px">
 <div id="col" style="position:absolute;left:64px;right:64px;top:{top}px"><div style="display:flex;justify-content:space-between;align-items:flex-end"><div>{title(f,t1,t2,80)}</div>{img or ''}</div><div style="position:relative;z-index:0;margin-top:{24*f}px">{content}</div>{note}</div>''')
 SL=[('1-campos','Aluguer','de campos.',lambda f:campos(f)+minis(f,EXTRA,3)),
-    ('2-mensalidades','Mensalidades','de aulas.',lambda f:aula(f,'mensal')+aula(f,'kids',16)+f'<div style="margin-top:{14*f}px">{horarios(f)}</div>'),
+    ('2-mensalidades','Mensalidades','de aulas.',lambda f:aula(f,'mensal')+aula(f,'kids',16)+f'<div style="margin-top:{14*f}px">{horarios(f)}</div><div style="margin-top:{4*f}px;font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:{LB}">Mensalidades:</b> {MENSAL_NOTA}</div>'),
     ('3-avulso','Aulas avulso','e treino.',lambda f:aula(f,'avulso')+treino(f,16)+f'<div style="margin-top:{14*f}px">{horarios(f)}</div>')]
 FP=dict(zip([x[0] for x in SL],map(float,sys.argv[1].split(',')))) if len(sys.argv)>1 else {}
 FS=dict(zip([x[0] for x in SL],map(float,sys.argv[2].split(',')))) if len(sys.argv)>2 else {}
