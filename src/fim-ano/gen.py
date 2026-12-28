@@ -56,8 +56,9 @@ def row(l,v,n):
 cancel=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,ND,"#fff")}</style><body>{BGD}
 <img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:56px;height:30px">
 <div style="position:absolute;left:64px;right:64px;top:140px">
-<div style="{H1};font-size:96px;white-space:nowrap">Novas regras<br>de cancelamento.</div>
-<div class="is" style="font-size:64px;line-height:1.05;color:{LB};margin-top:12px">A partir de 2 de janeiro.</div>
+<div style="{H1};font-size:104px">Cancelamento</div>
+<div class="is" style="font-size:96px;line-height:1;color:{LB}">de reservas.</div>
+<div style="font-size:26px;font-weight:700;margin-top:22px">Novas regras para os campos, a partir de 2 de janeiro.</div>
 <div style="margin-top:34px">{row("24h ou mais","Grátis","Sem custos")}{row("Entre 24h e 12h","50%","Do valor da reserva")}{row("Menos de 12h","100%","Valor total da reserva")}</div>
 <div style="font-size:25px;line-height:1.45;font-weight:600;margin-top:30px;opacity:.9">Não vais conseguir jogar? Cancela logo que saibas. Assim o campo fica livre para outros jogadores.</div></div>
 {END}'''
