@@ -33,6 +33,7 @@ def jogbody(img,blur):
 <img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:1700px;width:1200px;filter:drop-shadow(0 20px 50px rgba(0,10,30,.55))">'''
 jog=jogbody('jogador-fx-sem-rasto.png',4)
 jognat=jogbody('jogador.png',6)
+jog3=jognat.replace('top:600px;height:2900px','top:190px;height:2650px').replace('top:1700px;width:1200px','top:1180px;width:1150px')
 app2=f'''{BG}
 <img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:150px;width:560px">
 <div style="position:absolute;left:0;right:0;top:585px;text-align:center">
@@ -59,5 +60,7 @@ html{{background:{ND}}} html,body{{width:{W+2*BL}px!important;height:{H+2*BL}px!
         pg.pdf(path=name+'-raw.pdf',width=f'{(W+2*BL)/10}mm',height=f'{(H+2*BL)/10}mm',print_background=True,scale=sc,margin={'top':'0','bottom':'0','left':'0','right':'0'},page_ranges='1')
         b.close()
 for a in sys.argv[1:]:
-    render({'app':app,'app2':app2,'jog':jog,'jognat':jognat}[a], 'lona-'+a)
+    if a=='jog3': H=3000
+    else: H=4000
+    render({'app':app,'app2':app2,'jog':jog,'jognat':jognat,'jog3':jog3}[a], 'lona-'+a)
 print('ok')
