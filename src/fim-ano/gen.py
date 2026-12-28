@@ -32,21 +32,18 @@ reservar=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,CL,
 <div style="position:absolute;left:64px;top:140px;width:600px">
 <div style="{H1};font-size:84px;white-space:nowrap">O primeiro<br>jogo de 2027<br>já se reserva.</div>
 <div class="is" style="font-size:58px;line-height:1.08;color:{BL};margin-top:14px">Na app ou em tomarpadel.pt.</div>
-<div style="font-size:25px;line-height:1.45;font-weight:600;margin-top:24px">Reservas abertas para jogos a partir de 1 de janeiro.</div>
+<div style="font-size:25px;line-height:1.45;font-weight:600;margin-top:24px">Reservas abertas para jogos a partir de 2 de janeiro.</div>
 <div style="display:flex;gap:10px;margin-top:30px">{badge(1,'apple')}{badge(1,'play')}</div></div>
 {phone('reservar',350,5,'right:50px;top:470px')}
 {END}'''
 
-bomano=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,ND,"#fff")}</style><body>{BGD}
-{big("2027","#5fd0f5",.45,880)}
-<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:56px;height:30px">
+bomano=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,CL,N)}</style><body>
+{big("2027","#1a6fb8",.28,880)}
+<img src="{k.LOGOS}azul_horizontal.png" style="position:absolute;left:64px;top:56px;height:30px">
 <div style="position:absolute;left:64px;right:64px;top:150px">
 <div style="{H1};font-size:150px">Bom ano.</div>
-<div class="is" style="font-size:72px;line-height:1.05;color:{LB};margin-top:12px">Vemo-nos em 2027, no campo.</div>
-<div style="display:flex;background:#fff;color:{N};border-radius:22px;padding:26px 0;margin-top:44px;width:760px">
- <div style="flex:1;padding:0 30px"><div style="font-weight:800;font-size:15px;letter-spacing:.12em;color:{BL}">HOJE, 31</div><div style="font-weight:900;font-stretch:90%;font-size:40px;margin-top:6px">Até às 18:00</div></div>
- <div style="flex:1;padding:0 30px;border-left:1.5px solid rgba(21,64,110,.13)"><div style="font-weight:800;font-size:15px;letter-spacing:.12em;color:{BL}">1 DE JANEIRO</div><div style="font-weight:900;font-stretch:90%;font-size:40px;margin-top:6px">Encerrado</div></div>
-</div></div>
+<div class="is" style="font-size:72px;line-height:1.05;color:{BL};margin-top:12px">Vemo-nos em 2027, no campo.</div>
+<div style="font-size:28px;line-height:1.45;font-weight:600;margin-top:30px;max-width:820px">Obrigado por mais um ano de padel, convívio e boa companhia.</div></div>
 {END}'''
 for html,name in [(obrigado,'dez29-obrigado-2026-v2'),(reservar,'dez30-reservar-2027'),(bomano,'dez31-bom-ano-v2')]:
     k.render(html,OUT+name+'.jpg',1080,1350)
