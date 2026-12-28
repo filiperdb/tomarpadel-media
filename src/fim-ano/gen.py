@@ -45,5 +45,20 @@ bomano=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,CL,N)
 <div class="is" style="font-size:72px;line-height:1.05;color:{BL};margin-top:12px">Vemo-nos em 2027, no campo.</div>
 <div style="font-size:28px;line-height:1.45;font-weight:600;margin-top:30px;max-width:820px">Obrigado por mais um ano de padel, convívio e boa companhia.</div></div>
 {END}'''
-for html,name in [(obrigado,'dez29-obrigado-2026-v2'),(reservar,'dez30-reservar-2027'),(bomano,'dez31-bom-ano-v2')]:
+if 'cancel' not in sys.argv:
+  for html,name in [(obrigado,'dez29-obrigado-2026-v2'),(reservar,'dez30-reservar-2027'),(bomano,'dez31-bom-ano-v2')]:
     k.render(html,OUT+name+'.jpg',1080,1350)
+
+def row(l,v,n):
+    return f'''<div style="display:flex;align-items:center;justify-content:space-between;background:#fff;color:{N};border-radius:20px;padding:26px 34px;margin-top:16px">
+<div><div style="font-weight:800;font-size:15px;letter-spacing:.12em;color:{BL}">ANTECEDÊNCIA</div><div style="font-weight:900;font-stretch:95%;font-size:40px;margin-top:4px">{l}</div></div>
+<div style="text-align:right"><div style="font-weight:900;font-stretch:90%;font-size:56px;line-height:1">{v}</div><div style="font-weight:600;font-size:17px;opacity:.65;margin-top:4px">{n}</div></div></div>'''
+cancel=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,ND,"#fff")}</style><body>{BGD}
+<img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:56px;height:30px">
+<div style="position:absolute;left:64px;right:64px;top:140px">
+<div style="{H1};font-size:96px;white-space:nowrap">Novas regras<br>de cancelamento.</div>
+<div class="is" style="font-size:64px;line-height:1.05;color:{LB};margin-top:12px">A partir de 2 de janeiro.</div>
+<div style="margin-top:34px">{row("24h ou mais","Grátis","Sem custos")}{row("Entre 24h e 12h","50%","Do valor da reserva")}{row("Menos de 12h","100%","Valor total da reserva")}</div>
+<div style="font-size:25px;line-height:1.45;font-weight:600;margin-top:30px;opacity:.9">Não vais conseguir jogar? Cancela logo que saibas. Assim o campo fica livre para outros jogadores.</div></div>
+{END}'''
+if 'cancel' in sys.argv: k.render(cancel,OUT+'jan02-cancelamento.jpg',1080,1350)
