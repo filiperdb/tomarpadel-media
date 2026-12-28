@@ -33,17 +33,15 @@ def campos1(f):
 {row('Jovem','Até aos 16 anos. Só em horário low-cost','16€','4€')}</table></div>'''
 tt=f'<div style="display:flex;align-items:baseline;gap:40px"><div style="font-weight:900;font-stretch:112%;font-size:200px;line-height:1;letter-spacing:-.035em">Tabela</div><div class="is" style="font-size:186px;line-height:1;color:{LB}">de preços.</div></div>'
 body=f'''<div style="position:absolute;left:{-BL-20}px;top:{-BL-20}px;width:{W+2*BL+40}px;height:{H+2*BL+40}px;background:radial-gradient(ellipse at 70% 0%,#1d5a96 0%,{N} 45%,{ND} 100%)"></div>
-<img src="{P}logo-branco-horizontal.svg" style="position:absolute;right:100px;top:105px;height:78px">
-<div style="position:absolute;left:100px;top:55px">{tt}</div>
-<div style="position:absolute;left:100px;top:330px;width:1000px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos1(f)}{minis(f,EXTRA,3)}<div style="height:{4*f}px"></div>{appcard(f)}</div>
-<div style="position:absolute;left:1180px;top:330px;right:100px">
+<img src="{P}logo-branco-horizontal.svg" style="position:absolute;right:100px;top:120px;height:78px">
+<div style="position:absolute;left:100px;top:70px">{tt}</div>
+<div style="position:absolute;left:100px;top:375px;width:1000px"><div class="h" style="margin-bottom:{14*f}px">Aluguer de campos</div>{campos1(f)}{minis(f,EXTRA,3)}<div style="height:{4*f}px"></div>{appcard(f)}</div>
+<div style="position:absolute;left:1180px;top:375px;right:100px">
 <div class="h" style="margin-bottom:{14*f}px">Aulas de padel</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:{16*f}px">{aula(f,'mensal')}{aula(f,'kids')}{aula(f,'avulso')}{treino(f)}</div>
-<div class="card" style="margin-top:{16*f}px;display:flex;align-items:center;padding:{16*f}px {26*f}px;gap:{26*f}px">
-<div style="flex:none"><div class="h" style="font-size:{26*f}px;line-height:1.05">Cancelamento</div><div class="sub" style="margin-top:{3*f}px">Reservas de campo</div></div>
-<div style="flex:1;display:flex">{''.join(f'<div style="flex:1;padding-left:{22*f}px;border-left:{1.5*f}px solid rgba(21,64,110,.13)"><div style="font-weight:800;font-size:{13*f}px;letter-spacing:.1em;color:#1a6fb8;text-transform:uppercase">{a}</div><div style="font-weight:900;font-stretch:90%;font-size:{30*f}px;margin-top:{3*f}px">{b}</div></div>' for a,b in [('24h ou mais antes','Grátis'),('Entre 24h e 12h','50%'),('Menos de 12h','Valor total')])}</div></div>
-<div style="margin-top:{10*f}px">{horarios(f)}</div></div>
-<div style="position:absolute;left:1180px;right:100px;bottom:42px;display:flex;justify-content:space-between;align-items:flex-end">{contactos(f*1.15)}<div style="font-weight:600;font-size:{16*f}px;opacity:.6">{NOTA}</div></div>'''
+<div style="margin-top:{16*f}px">{horarios(f)}</div>
+<div style="margin-top:{6*f}px;font-weight:600;font-size:{15*f}px;line-height:1.5;opacity:.8"><b style="color:#5fd0f5">Cancelamento de reservas de campo:</b> grátis até 24h antes, 50% entre 24h e 12h, valor total com menos de 12h.</div></div>
+<div style="position:absolute;left:1180px;right:100px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end">{contactos(f*1.15)}<div style="font-weight:600;font-size:{16*f}px;opacity:.6">{NOTA}</div></div>'''
 css_=k.css_base(W,H,ND,'#fff')+css(f)
 html=f'''<!doctype html><meta charset=utf-8><style>{css_}
 html{{background:{ND}}}
