@@ -63,3 +63,14 @@ cancel=f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,1350,ND,"#
 <div style="font-size:25px;line-height:1.45;font-weight:600;margin-top:30px;opacity:.9">Não vais conseguir jogar? Cancela logo que saibas. Assim o campo fica livre para outros jogadores.</div></div>
 {END}'''
 if 'cancel' in sys.argv: k.render(cancel,OUT+'jan02-cancelamento.jpg',1080,1350)
+
+import re
+def story(html, shift=250, big_top=1420):
+    h=html.replace('height:1350px','height:1920px')
+    h=re.sub(r'top:(\d+)px', lambda m: f'top:{int(m.group(1))+shift}px' if int(m.group(1))>=50 else m.group(0), h)
+    h=re.sub(r'(left:-20px;right:-20px;)top:\d+px', lambda m: f'{m.group(1)}top:{big_top}px', h)
+    h=re.sub(r'(_horizontal.png" style="position:absolute;left:64px;)top:\d+px', r'\1top:250px', h)
+    return h
+if 'stories' in sys.argv:
+    for html,name in [(obrigado,'dez29-obrigado-2026-v2-story'),(reservar,'dez30-reservar-2027-story'),(bomano,'dez31-bom-ano-v2-story'),(cancel,'jan02-cancelamento-story')]:
+        k.render(story(html, 260 if 'reservar' in name else (210 if 'cancel' in name else 300)),OUT+name+'.jpg',1080,1920)
