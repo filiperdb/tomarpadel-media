@@ -11,7 +11,7 @@ END='<script>document.fonts.ready.then(()=>document.body.dataset.ok=1)</script><
 BGD=f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,#1d5a96 0%,{N} 45%,{ND} 100%)"></div>'
 H1='font-weight:900;font-stretch:112%;line-height:.92;letter-spacing:-.035em'
 def big(txt,col,op,top):
-    return f'<div style="position:absolute;left:-20px;right:-20px;top:{top}px;text-align:center;font-weight:900;font-stretch:112%;font-size:370px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:3px {col};opacity:{op}">{txt}</div>'
+    return f'<div style="position:absolute;left:-20px;right:-20px;top:{top}px;text-align:center;font-weight:900;font-stretch:112%;font-size:370px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:7px {col};opacity:{op}">{txt}</div>'
 def phone(img,w,rot,extra=''):
     h=w*(0.11+664/390)+2*w*.03
     return f'''<div style="position:absolute;{extra};width:{w}px;height:{h}px;background:#0b0f16;border-radius:{w*.14}px;padding:{w*.03}px;box-shadow:0 30px 70px rgba(13,44,79,.35);transform:rotate({rot}deg)">
