@@ -10,7 +10,7 @@ END='<script>document.fonts.ready.then(()=>document.body.dataset.ok=1)</script><
 BG=f'<div style="position:absolute;left:{-BL-10}px;top:{-BL-10}px;width:{W+2*BL+20}px;height:{H+2*BL+20}px;background:radial-gradient(ellipse at 70% 0%,#1d5a96 0%,{N} 45%,{ND} 100%)"></div>'
 def phone(w,img):
     h=w*2532/1170
-    return f'''<div style="width:{w+40}px;height:{h+40}px;background:#0b0f16;border-radius:{w*.14}px;padding:20px;box-shadow:0 60px 120px rgba(0,10,30,.5);position:relative">
+    return f'''<div style="width:{w+40}px;height:{h+40}px;background:#0b0f16;border-radius:{w*.14}px;padding:20px;position:relative">
 <div style="width:100%;height:100%;border-radius:{w*.12}px;overflow:hidden;background:url({img}) top/100% auto no-repeat,#0b2a4c"></div>
 <div style="position:absolute;top:44px;left:50%;transform:translateX(-50%);width:{w*.29}px;height:{w*.085}px;border-radius:99px;background:#0b0f16"></div></div>'''
 def step(n,t):

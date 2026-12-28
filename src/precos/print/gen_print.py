@@ -15,7 +15,7 @@ def badge(f,kind):
 <div style="height:{h*.52}px;display:flex">{icon}</div><div style="line-height:1;white-space:nowrap"><div style="font-weight:500;font-size:{10.5*f}px;letter-spacing:.03em;margin-bottom:{3*f}px">{t}</div><div style="font-weight:600;font-size:{22*f}px;letter-spacing:-.01em">{m}</div></div></div>'''
 def phone(f,h):
     w=h*1170/2532+ 2*10*f
-    return f'''<div style="width:{w}px;height:{h+20*f}px;background:#0b0f16;border-radius:{44*f}px;padding:{10*f}px;box-shadow:0 {18*f}px {40*f}px rgba(0,20,50,.35);position:relative">
+    return f'''<div style="width:{w}px;height:{h+20*f}px;background:#0b0f16;border-radius:{44*f}px;padding:{10*f}px;position:relative">
 <div style="width:100%;height:100%;border-radius:{35*f}px;overflow:hidden;background:url({P}scr-full.png) center {36*f}px/100% auto no-repeat,#0b2a4c"></div>
 <div style="position:absolute;top:{16*f}px;left:50%;transform:translateX(-50%);width:{62*f}px;height:{18*f}px;border-radius:99px;background:#0b0f16"></div></div>'''
 def appcard(f):
