@@ -29,8 +29,8 @@ app=f'''{BG}
 CLUBE='#0b305f'
 def jogbody(img,blur):
     return f'''<div style="position:absolute;left:{-BL-10}px;top:{-BL-10}px;width:{W+2*BL+20}px;height:{H+2*BL+20}px;background:linear-gradient(90deg,#0b305f 0%,#0c2a52 50%,#0e1e36 100%)"></div>
-<img src="{TP}{img}" style="position:absolute;left:50%;transform:translateX(-50%);top:820px;height:2420px;filter:blur({blur}px)">
-<img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:1720px;width:1200px;filter:drop-shadow(0 20px 50px rgba(0,10,30,.55))">'''
+<img src="{TP}{img}" style="position:absolute;left:50%;transform:translateX(-50%);top:600px;height:2900px;filter:blur({blur}px)">
+<img src="{P}logo-branco-vertical.svg" style="position:absolute;left:50%;transform:translateX(-50%);top:1700px;width:1200px;filter:drop-shadow(0 20px 50px rgba(0,10,30,.55))">'''
 jog=jogbody('jogador-fx-sem-rasto.png',4)
 jognat=jogbody('jogador.png',6)
 app2=f'''{BG}
