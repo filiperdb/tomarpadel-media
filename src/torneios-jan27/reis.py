@@ -17,15 +17,15 @@ def duo(name,stops):
     out+=np.random.default_rng(5).normal(0,9,g.shape)[...,None]
     o=Image.fromarray(np.clip(out,0,255).astype(np.uint8)); o.putalpha(a); o.save(f'misto-{name}.png')
 def page(H,name):
-    hi,mid,dk,_=THEMES[name]; st=H>1350; s=250 if st else 0
-    ph_h=1500 if not st else 1560; ph_top=110 if not st else 360
+    hi,mid,dk,_=THEMES[name]; st=H>1600; s=250 if st else 0
+    ph_h=(1500 if H==1350 else 1660) if not st else 1560; ph_top=110 if not st else 360
     big='font-weight:900;font-stretch:118%;letter-spacing:-.05em;line-height:.8;white-space:nowrap'
-    info_top=(1350-250) if not st else (1920-250-200)
+    info_top=(H-250) if not st else (1920-250-200)
     cell=lambda l,v: f'<div style="flex:1;padding:0 22px;border-left:1.5px solid rgba(255,255,255,.22)"><div style="font-weight:800;font-size:17px;letter-spacing:.14em;color:{GOLD}">{l}</div><div style="font-weight:900;font-stretch:92%;font-size:38px;line-height:1.05;margin-top:6px">{v}</div></div>'
     return f'''<!doctype html><meta charset=utf-8><style>{k.css_base(1080,H,dk,"#fff")}</style><body>
 <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,{hi} 0%,{mid} 45%,{dk} 100%)"></div>
-<div style="position:absolute;left:0;right:0;top:{118+s}px;display:flex;align-items:center;justify-content:center;gap:14px">{CROWN(60)}<span class="is" style="font-size:62px;color:{GOLD}">Torneio dos</span></div>
-<div style="position:absolute;left:-40px;right:-40px;top:{205+s}px;text-align:center;{big};font-size:330px;color:transparent;-webkit-text-stroke:5px {GOLD};opacity:.9">REIS</div>
+<div style="position:absolute;left:0;right:0;top:{104+s}px;display:flex;align-items:center;justify-content:center;gap:18px">{CROWN(70)}<span style="font-weight:900;font-stretch:112%;font-size:78px;letter-spacing:.06em;color:{GOLD};line-height:1">TORNEIO</span><span class="is" style="font-size:66px;color:#fff;line-height:1">dos</span></div>
+<div style="position:absolute;left:-40px;right:-40px;top:{215+s}px;text-align:center;{big};font-size:330px;color:transparent;-webkit-text-stroke:5px {GOLD};opacity:.9">REIS</div>
 <img src="{P}misto-{name}.png" style="position:absolute;left:50%;transform:translateX(-50%);top:{ph_top}px;height:{ph_h}px;filter:drop-shadow(0 0 40px rgba(244,195,79,.3))">
 <div style="position:absolute;left:0;right:0;bottom:0;height:{620 if not st else 760}px;background:linear-gradient(180deg,rgba(0,0,0,0),{dk}cc 50%,{dk})"></div>
 <img src="{k.LOGOS}branco_horizontal.png" style="position:absolute;left:64px;top:{56+s}px;height:32px">
