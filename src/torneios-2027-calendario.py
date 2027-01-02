@@ -7,7 +7,7 @@ T=[('23 e 24','JAN','Torneio dos Reis e Rainhas','Mx6 · Mx5 · Mx4 · Mx3','#3f
    ('3 e 4','JUL','Summer Padel Duo','Mx6 · Mx5 · Mx4 · Mx3','#ff8a3d'),
    ('18 e 19','SET',"Non-Stop Men's Padel 24H",'Das 20h às 20h · M6 · M5 · M4 · M3','#8a64b8'),
    ('7 a 10','OUT','Torneio Templários','5.ª edição · M6 · M5 · M4 · M3 · F6 · F5 · F4','#c8925a'),
-   ('27','NOV','Final Four Ranking 2027','Ranking 2027',LB),
+   ('27','NOV','Final Four Ranking 2027','Final do ranking anual',LB),
    ('10 a 12','DEZ','Torneio de Natal','2.ª edição · Especial Equipas','#e0213f')]
 def page(H):
     st=H>1350; top=250+10 if st else 56
