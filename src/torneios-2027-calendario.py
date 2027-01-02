@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'/home/claude/tomarpadel-media/kit-torneio')
 from kit import core as k
 N,ND,LB='#15406e','#0d2c4f','#5fd0f5'
-T=[('23 e 24','JAN','Torneio dos Reis e Rainhas','Mx6 · Mx5 · Mx4 · Mx3','#3f8f9a'),
+T=[('23 e 24','JAN','Torneio Perfect Duo','Mx6 · Mx5 · Mx4 · Mx3','#3f8f9a'),
    ('11 a 14','MAR','Torneio Carlsberg Pro Series','M6 · M5 · M4 · M3 · F6 · F5 · F4','#2fa35a'),
    ('6 a 9','MAI','6.º Aniversário TomarPadel','by LPJsports · M6 · M5 · M4 · M3 · F6 · F5 · F4','#f4c34f'),
    ('3 e 4','JUL','Summer Padel Duo','Mx6 · Mx5 · Mx4 · Mx3','#ff8a3d'),

@@ -2,7 +2,7 @@ import sys, calendar; sys.path.insert(0,'/home/claude/tomarpadel-media/kit-torne
 from kit import core as k
 N,LB='#15406e','#5fd0f5'
 MES=['JANEIRO','FEVEREIRO','MARÇO','ABRIL','MAIO','JUNHO','JULHO','AGOSTO','SETEMBRO','OUTUBRO','NOVEMBRO','DEZEMBRO']
-EV={1:([23,24],'Reis e Rainhas','#3f8f9a'),3:([11,12,13,14],'Carlsberg Pro Series','#2fa35a'),5:([6,7,8,9],'6.º Aniversário','#f4c34f'),
+EV={1:([23,24],'Perfect Duo','#3f8f9a'),3:([11,12,13,14],'Carlsberg Pro Series','#2fa35a'),5:([6,7,8,9],'6.º Aniversário','#f4c34f'),
     7:([3,4],'Summer Padel Duo','#ff8a3d'),9:([18,19],'Non-Stop 24H','#8a64b8'),10:([7,8,9,10],'Templários','#c8925a'),
     11:([27],'Final Four Ranking','#5fd0f5'),12:([10,11,12],'Torneio de Natal','#e0213f')}
 def month(m,cw,ch):

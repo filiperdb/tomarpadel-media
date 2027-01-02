@@ -10,7 +10,7 @@ EV=[('01','SEX','Dia de Ano Novo','Clube fechado.','Fechado','#ffffff'),
 ('10','DOM','Mini Torneio Mix','09:00 às 12:00 · F5 · 10€ por pessoa','Mini torneio',LIME),
 ('16','SÁB','Mini Torneio Mix','21:30 às 00:00 · M3+ · M3 · M4+ · 10€ por pessoa','Mini torneio',LIME),
 ('17','DOM','Mini Torneio Mix','09:00 às 12:00 · M6 · F6 · 10€ por pessoa','Mini torneio',LIME),
-('23 e 24','SÁB e DOM','Torneio dos Reis e Rainhas','Dia 23: Mx5 e Mx6 · Dia 24: Mx3 e Mx4 · 17,50€ por pessoa','Torneio',RED)]
+('23 e 24','SÁB e DOM','Torneio Perfect Duo','Dia 23: Mx5 e Mx6 · Dia 24: Mx3 e Mx4 · 17,50€ por pessoa','Torneio',RED)]
 def ev_rows(fs=1.0):
     out=''
     for i,(d,w,t,sub,pill,c) in enumerate(EV):
@@ -41,7 +41,7 @@ def cell(d,h=92,fs=1.0):
     tag=''
     def t(c,txt,ring='#0b2a4c'): return f'<div style="display:flex;align-items:center;gap:{6*fs}px"><div style="flex:none;width:{16*fs}px;height:{16*fs}px;border-radius:50%;background:{c};box-shadow:inset 0 0 0 2px {ring}"></div><div style="font-size:{12*fs}px;font-weight:800;line-height:1">{txt}</div></div>'
     if d in (9,10,16,17): tag=t(LIME,'MINI TORNEIO','#5b7591')
-    if d in (23,24): st=f'background:{RED};color:#fff;';tag=t('#fff','REIS E RAINHAS',RED)
+    if d in (23,24): st=f'background:{RED};color:#fff;';tag=t('#fff','PERFECT DUO',RED)
     if d==1: st='background:repeating-linear-gradient(135deg,#dfe7ef 0 8px,#eef3f7 8px 16px);color:#8aa0b6;border:2px solid #d3dde8;';tag=f'<div style="font-size:{12*fs}px;font-weight:800">FECHADO</div>'
     return f'<div style="{base}{st}"><div>{d}</div>{tag}</div>'
 def grid(h=92,fs=1.0,gap=10):
@@ -50,7 +50,7 @@ def grid(h=92,fs=1.0,gap=10):
 LEG=[(f'background:{LB}','Segunda a sexta · Promoção','16:30 às 18:00: 5,50€ por pessoa, 22€ por campo. Também às quartas.'),
 (f'background:{NAVY}','Quartas · Desafio do mês','Roleta da sorte, com imperial.'),
 (f'background:{LIME};border-radius:50%','Mini torneios Mix','Dias 9, 10, 16 e 17. 8 participantes, 10€ por pessoa.'),
-(f'background:{RED}','Torneio dos Reis e Rainhas','23 e 24 de janeiro. 17,50€ por pessoa.'),
+(f'background:{RED}','Torneio Perfect Duo','23 e 24 de janeiro. 17,50€ por pessoa.'),
 (f'background:repeating-linear-gradient(135deg,#dfe7ef 0 4px,#eef3f7 4px 8px);border:2px solid #d3dde8','Dia 1','Ano Novo: clube fechado.')]
 def legend(fs=1.0,cols=2):
     return f'<div style="display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:{16*fs}px {30*fs}px">'+''.join(f'<div style="display:grid;grid-template-columns:{26*fs}px minmax(0,1fr);gap:{14*fs}px;align-items:start"><div style="width:{26*fs}px;height:{26*fs}px;border-radius:{8*fs}px;{sw};margin-top:2px"></div><div><div style="font-weight:800;font-size:{22*fs}px">{a}</div><div style="font-size:{17*fs}px;line-height:1.35;margin-top:{4*fs}px">{b}</div></div></div>' for sw,a,b in LEG)+'</div>'
